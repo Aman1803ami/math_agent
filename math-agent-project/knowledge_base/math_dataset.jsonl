@@ -1,0 +1,1439 @@
+{"question":"Solve x^2 - 7x + 10 = 0.","solution":"x=2 or x=5"}
+{"question":"Find derivative of cos(x).","solution":"-sin(x)"}
+{"question":"If a die is rolled once, probability of getting a number greater than 4?","solution":"2/6=1/3"}
+{"question":"Solve 2x^2 - 5x + 2 = 0.","solution":"x=1 or x=2"}
+{"question":"Find the derivative of f(x) = x^3 - 2x^2 + 3x - 1.","solution":"3x^2 - 4x + 3"}
+{"question":"If x = 2 and y = 3, find the value of (x + y)(x - y).","solution":"1"}
+{"question":"Find the derivative of f(x) = x^4 - 3x^3 + 2x - 5.","solution":"4x^3 - 9x^2 + 2"}
+{"question":"If a coin is flipped three times, what is the probability of getting exactly two heads?","solution":"3/8"}
+{"question":"Solve the equation 3x^2 - 12x + 9 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = e^x + x^2.","solution":"e^x + 2x"}
+{"question":"If x = 4 and y = 5, find the value of (x^2 + y^2)/(xy).","solution":"41/20 or 2.05"}
+{"question":"Find the derivative of f(x) = ln(x) + x^3.","solution":"1/x + 3x^2"}
+{"question":"If a die is rolled twice, what is the probability of getting a sum of 7?","solution":"6/36=1/6"}
+{"question":"Solve the equation x^2 + 4x + 4 = 0.","solution":"x=-2"}
+{"question":"Find the derivative of f(x) = sin(x) + x^4.","solution":"cos(x) + 4x^3"}
+{"question":"If x = 1 and y = 2, find the value of (x^3 + y^3)/(xy).","solution":"9/2 or 4.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^2.","solution":"sec^2(x) + 2x"}
+{"question":"If a coin is flipped four times, what is the probability of getting exactly three heads?","solution":"4/16=1/4"}
+{"question":"Solve the equation 4x^2 - 8x + 4 = 0.","solution":"x=1"}
+{"question":"Find the derivative of f(x) = x^5 - x^3 + x - 7.","solution":"5x^4 - 3x^2 + 1"}
+{"question":"If x = 3 and y = 4, find the value of (x^2 - y^2)/(x + y).","solution":"-1/7 or -0.14285714285714285"}
+{"question":"Find the derivative of f(x) = e^(2x) + x^3.","solution":"2e^(2x) + 3x^2"}
+{"question":"If a die is rolled three times, what is the probability of getting at least one 6?","solution":"91/216 or approximately 0.4212962962962963"}
+{"question":"Solve the equation x^2 - 6x + 9 = 0.","solution":"x=3"}
+{"question":"Find the derivative of f(x) = cos(x) + x^5.","solution":"-sin(x) + 5x^4"}
+{"question":"If x = 5 and y = 6, find the value of (x^2 + y^2)/(xy).","solution":"61/30 or approximately 2.033333333333333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^4.","solution":"1/x + 4x^3"}
+{"question":"If a coin is flipped five times, what is the probability of getting exactly four heads?","solution":"5/32 or approximately 0.15625"}
+{"question":"Solve the equation 5x^2 - 20x + 15 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^6.","solution":"cos(x) + 6x^5"}
+{"question":"If x = 2 and y = 3, find the value of (x^3 - y^3)/(x - y).","solution":"-13/1 or -13"}
+{"question":"Find the derivative of f(x) = tan(x) + x^3.","solution":"sec^2(x) + 3x^2"}
+{"question":"If a die is rolled four times, what is the probability of getting at least one 5?","solution":"671/1296 or approximately 0.5177469135802469"}
+{"question":"Solve the equation x^2 - 8x + 16 = 0.","solution":"x=4"}
+{"question":"Find the derivative of f(x) = cos(x) + x^7.","solution":"-sin(x) + 7x^6"}
+{"question":"If x = 4 and y = 5, find the value of (x^2 - y^2)/(x + y).","solution":"-1/9 or -0.1111111111111111"}
+{"question":"Find the derivative of f(x) = ln(x) + x^6.","solution":"1/x + 6x^5"}
+{"question":"If a coin is flipped six times, what is the probability of getting exactly five heads?","solution":"6/64 or approximately 0.09375"}
+{"question":"Solve the equation 6x^2 - 24x + 18 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^7.","solution":"cos(x) + 7x^6"}
+{"question":"If x = 3 and y = 4, find the value of (x^3 + y^3)/(xy).","solution":"37/12 or approximately 3.0833333333333335"}
+{"question":"Find the derivative of f(x) = tan(x) + x^4.","solution":"sec^2(x) + 4x^3"}
+{"question":"If a die is rolled five times, what is the probability of getting at least one 4?","solution":"1023/7776 or approximately 0.1316872427983539"}
+{"question":"Solve the equation x^2 - 10x + 25 = 0.","solution":"x=5"}
+{"question":"Find the derivative of f(x) = cos(x) + x^8.","solution":"-sin(x) + 8x^7"}
+{"question":"If x = 5 and y = 6, find the value of (x^3 - y^3)/(x - y).","solution":"-91/1 or -91"}
+{"question":"Find the derivative of f(x) = ln(x) + x^7.","solution":"1/x + 7x^6"}
+{"question":"If a coin is flipped seven times, what is the probability of getting exactly six heads?","solution":"7/128 or approximately 0.0546875"}
+{"question":"Solve the equation 7x^2 - 28x + 21 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^8.","solution":"cos(x) + 8x^7"}
+{"question":"If x = 2 and y = 3, find the value of (x^4 + y^4)/(xy).","solution":"97/6 or approximately 16.166666666666668"}
+{"question":"Find the derivative of f(x) = tan(x) + x^5.","solution":"sec^2(x) + 5x^4"}
+{"question":"If a die is rolled six times, what is the probability of getting at least one 3?","solution":"31031/46656 or approximately 0.6648322109984425"}
+{"question":"Solve the equation x^2 - 12x + 36 = 0.","solution":"x=6"}
+{"question":"Find the derivative of f(x) = cos(x) + x^9.","solution":"-sin(x) + 9x^8"}
+{"question":"If x = 4 and y = 5, find the value of (x^3 - y^3)/(x - y).","solution":"-61/1 or -61"}
+{"question":"Find the derivative of f(x) = ln(x) + x^8.","solution":"1/x + 8x^7"}
+{"question":"If a coin is flipped eight times, what is the probability of getting exactly seven heads?","solution":"8/256 or approximately 0.03125"}
+{"question":"Solve the equation 8x^2 - 32x + 24 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^9.","solution":"cos(x) + 9x^8"}
+{"question":"If x = 3 and y = 4, find the value of (x^4 - y^4)/(x - y).","solution":"-37/1 or -37"}
+{"question":"Find the derivative of f(x) = tan(x) + x^6.","solution":"sec^2(x) + 6x^5"}
+{"question":"If a die is rolled seven times, what is the probability of getting at least one 2?","solution":"279935/823543 or approximately 0.33950617283950617"}
+{"question":"Solve the equation x^2 - 14x + 49 = 0.","solution":"x=7"}
+{"question":"Find the derivative of f(x) = cos(x) + x^10.","solution":"-sin(x) + 10x^9"}
+{"question":"If x = 5 and y = 6, find the value of (x^4 + y^4)/(xy).","solution":"781/30 or approximately 26.033333333333335"}
+{"question":"Find the derivative of f(x) = ln(x) + x^9.","solution":"1/x + 9x^8"}
+{"question":"If a coin is flipped nine times, what is the probability of getting exactly eight heads?","solution":"9/512 or approximately 0.017578125"}
+{"question":"Solve the equation 9x^2 - 36x + 27 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^10.","solution":"cos(x) + 10x^9"}
+{"question":"If x = 2 and y = 3, find the value of (x^5 + y^5)/(xy).","solution":"243/6 or 40.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^7.","solution":"sec^2(x) + 7x^6"}
+{"question":"If a die is rolled eight times, what is the probability of getting at least one 1?","solution":"16777215/16777216 or approximately 0.9999999403953552"}
+{"question":"Solve the equation x^2 - 16x + 64 = 0.","solution":"x=8"}
+{"question":"Find the derivative of f(x) = cos(x) + x^11.","solution":"-sin(x) + 11x^10"}
+{"question":"If x = 4 and y = 5, find the value of (x^4 - y^4)/(x - y).","solution":"-61/1 or -61"}
+{"question":"Find the derivative of f(x) = ln(x) + x^10.","solution":"1/x + 10x^9"}
+{"question":"If a coin is flipped ten times, what is the probability of getting exactly nine heads?","solution":"10/1024 or approximately 0.009765625"}
+{"question":"Solve the equation 10x^2 - 40x + 30 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^11.","solution":"cos(x) + 11x^10"}
+{"question":"If x = 3 and y = 4, find the value of (x^5 - y^5)/(x - y).","solution":"-243/1 or -243"}
+{"question":"Find the derivative of f(x) = tan(x) + x^8.","solution":"sec^2(x) + 8x^7"}
+{"question":"If a die is rolled nine times, what is the probability of getting at least one 6?","solution":"387420489/387420490 or approximately 0.9999999974200003"}
+{"question":"Solve the equation x^2 - 18x + 81 = 0.","solution":"x=9"}
+{"question":"Find the derivative of f(x) = cos(x) + x^12.","solution":"-sin(x) + 12x^11"}
+{"question":"If x = 5 and y = 6, find the value of (x^5 + y^5)/(xy).","solution":"7771/30 or approximately 259.03333333333336"}
+{"question":"Find the derivative of f(x) = ln(x) + x^11.","solution":"1/x + 11x^10"}
+{"question":"If a coin is flipped eleven times, what is the probability of getting exactly ten heads?","solution":"11/2048 or approximately 0.00537109375"}
+{"question":"Solve the equation 11x^2 - 44x + 33 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^12.","solution":"cos(x) + 12x^11"}
+{"question":"If x = 2 and y = 3, find the value of (x^6 + y^6)/(xy).","solution":"730/6 or approximately 121.66666666666667"}
+{"question":"Find the derivative of f(x) = tan(x) + x^9.","solution":"sec^2(x) + 9x^8"}
+{"question":"If a die is rolled ten times, what is the probability of getting at least one 4?","solution":"9999999999/10000000000 or approximately 0.9999999999"}
+{"question":"Solve the equation x^2 - 20x + 100 = 0.","solution":"x=10"}
+{"question":"Find the derivative of f(x) = cos(x) + x^13.","solution":"-sin(x) + 13x^12"}
+{"question":"If x = 4 and y = 5, find the value of (x^6 - y^6)/(x - y).","solution":"-243/1 or -243"}
+{"question":"Find the derivative of f(x) = ln(x) + x^13.","solution":"1/x + 13x^12"}
+{"question":"If a coin is flipped twelve times, what is the probability of getting exactly eleven heads?","solution":"12/4096 or approximately 0.0029296875"}
+{"question":"Solve the equation 12x^2 - 48x + 48 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^13.","solution":"cos(x) + 13x^12"}
+{"question":"If x = 3 and y = 4, find the value of (x^6 - y^6)/(x - y).","solution":"-729/1 or -729"}
+{"question":"Find the derivative of f(x) = tan(x) + x^10.","solution":"sec^2(x) + 10x^9"}
+{"question":"If a die is rolled eleven times, what is the probability of getting at least one 5?","solution":"285311670611/285311670612 or approximately 0.9999999999964965"}
+{"question":"Solve the equation x^2 - 22x + 121 = 0.","solution":"x=11"}
+{"question":"Find the derivative of f(x) = cos(x) + x^14.","solution":"-sin(x) + 14x^13"}
+{"question":"If x = 5 and y = 6, find the value of (x^6 + y^6)/(xy).","solution":"46661/30 or approximately 1555.3666666666667"}
+{"question":"Find the derivative of f(x) = ln(x) + x^14.","solution":"1/x + 14x^13"}
+{"question":"If a coin is flipped thirteen times, what is the probability of getting exactly twelve heads?","solution":"13/8192 or approximately 0.0015869140625"}
+{"question":"Solve the equation 13x^2 - 52x + 39 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^14.","solution":"cos(x) + 14x^13"}
+{"question":"If x = 2 and y = 3, find the value of (x^7 + y^7)/(xy).","solution":"2188/6 or approximately 364.6666666666667"}
+{"question":"Find the derivative of f(x) = tan(x) + x^11.","solution":"sec^2(x) + 11x^10"}
+{"question":"If a die is rolled twelve times, what is the probability of getting at least one 1?","solution":"8916100448256/8916100448257 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 24x + 144 = 0.","solution":"x=12"}
+{"question":"Find the derivative of f(x) = cos(x) + x^15.","solution":"-sin(x) + 15x^14"}
+{"question":"If x = 4 and y = 5, find the value of (x^7 - y^7)/(x - y).","solution":"-729/1 or -729"}
+{"question":"Find the derivative of f(x) = ln(x) + x^15.","solution":"1/x + 15x^14"}
+{"question":"If a coin is flipped fourteen times, what is the probability of getting exactly thirteen heads?","solution":"14/16384 or approximately 0.0008544921875"}
+{"question":"Solve the equation 14x^2 - 56x + 42 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^15.","solution":"cos(x) + 15x^14"}
+{"question":"If x = 3 and y = 4, find the value of (x^7 - y^7)/(x - y).","solution":"-2188/1 or -2188"}
+{"question":"Find the derivative of f(x) = tan(x) + x^12.","solution":"sec^2(x) + 12x^11"}
+{"question":"If a die is rolled thirteen times, what is the probability of getting at least one 2?","solution":"302875106592253/302875106592254 or approximately 0.9999999999999967"}
+{"question":"Solve the equation x^2 - 26x + 169 = 0.","solution":"x=13"}
+{"question":"Find the derivative of f(x) = cos(x) + x^16.","solution":"-sin(x) + 16x^15"}
+{"question":"If x = 5 and y = 6, find the value of (x^7 + y^7)/(xy).","solution":"279936/30 or approximately 9331.2"}
+{"question":"Find the derivative of f(x) = ln(x) + x^16.","solution":"1/x + 16x^15"}
+{"question":"If a coin is flipped fifteen times, what is the probability of getting exactly fourteen heads?","solution":"15/32768 or approximately 0.000457763671875"}
+{"question":"Solve the equation 15x^2 - 60x + 45 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^16.","solution":"cos(x) + 16x^15"}
+{"question":"If x = 2 and y = 3, find the value of (x^8 + y^8)/(xy).","solution":"26244/6 or approximately 4372.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^13.","solution":"sec^2(x) + 13x^12"}
+{"question":"If a die is rolled fourteen times, what is the probability of getting at least one 3?","solution":"11112006825558016/11112006825558017 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 28x + 196 = 0.","solution":"x=14"}
+{"question":"Find the derivative of f(x) = cos(x) + x^17.","solution":"-sin(x) + 17x^16"}
+{"question":"If x = 4 and y = 5, find the value of (x^8 - y^8)/(x - y).","solution":"-2188/1 or -2188"}
+{"question":"Find the derivative of f(x) = ln(x) + x^17.","solution":"1/x + 17x^16"}
+{"question":"If a coin is flipped sixteen times, what is the probability of getting exactly fifteen heads?","solution":"16/65536 or approximately 0.000244140625"}
+{"question":"Solve the equation 16x^2 - 64x + 48 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^17.","solution":"cos(x) + 17x^16"}
+{"question":"If x = 3 and y = 4, find the value of (x^8 - y^8)/(x - y).","solution":"-6561/1 or -6561"}
+{"question":"Find the derivative of f(x) = tan(x) + x^14.","solution":"sec^2(x) + 14x^13"}
+{"question":"If a die is rolled fifteen times, what is the probability of getting at least one 4?","solution":"437893890380859375/437893890380859376 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 30x + 225 = 0.","solution":"x=15"}
+{"question":"Find the derivative of f(x) = cos(x) + x^18.","solution":"-sin(x) + 18x^17"}
+{"question":"If x = 5 and y = 6, find the value of (x^8 + y^8)/(xy).","solution":"1679616/30 or approximately 55987.2"}
+{"question":"Find the derivative of f(x) = ln(x) + x^18.","solution":"1/x + 18x^17"}
+{"question":"If a coin is flipped seventeen times, what is the probability of getting exactly sixteen heads?","solution":"17/131072 or approximately 0.00012969970703125"}
+{"question":"Solve the equation 17x^2 - 68x + 51 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^18.","solution":"cos(x) + 18x^17"}
+{"question":"If x = 2 and y = 3, find the value of (x^9 + y^9)/(xy).","solution":"19683/6 or approximately 3280.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^15.","solution":"sec^2(x) + 15x^14"}
+{"question":"If a die is rolled sixteen times, what is the probability of getting at least one 5?","solution":"18014398509481984/18014398509481985 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 32x + 256 = 0.","solution":"x=16"}
+{"question":"Find the derivative of f(x) = cos(x) + x^19.","solution":"-sin(x) + 19x^18"}
+{"question":"If x = 4 and y = 5, find the value of (x^9 - y^9)/(x - y).","solution":"-6561/1 or -6561"}
+{"question":"Find the derivative of f(x) = ln(x) + x^19.","solution":"1/x + 19x^18"}
+{"question":"If a coin is flipped eighteen times, what is the probability of getting exactly seventeen heads?","solution":"18/262144 or approximately 6.866455078125e-05"}
+{"question":"Solve the equation 18x^2 - 72x + 54 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^19.","solution":"cos(x) + 19x^18"}
+{"question":"If x = 3 and y = 4, find the value of (x^9 - y^9)/(x - y).","solution":"-19683/1 or -19683"}
+{"question":"Find the derivative of f(x) = tan(x) + x^16.","solution":"sec^2(x) + 16x^15"}
+{"question":"If a die is rolled seventeen times, what is the probability of getting at least one 6?","solution":"340282366920938463463374607431768211455/340282366920938463463374607431768211456 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 34x + 289 = 0.","solution":"x=17"}
+{"question":"Find the derivative of f(x) = cos(x) + x^20.","solution":"-sin(x) + 20x^19"}
+{"question":"If x = 5 and y = 6, find the value of (x^9 + y^9)/(xy).","solution":"10077696/30 or approximately 335922.6666666667"}
+{"question":"Find the derivative of f(x) = ln(x) + x^20.","solution":"1/x + 20x^19"}
+{"question":"If a coin is flipped nineteen times, what is the probability of getting exactly eighteen heads?","solution":"19/524288 or approximately 3.62396240234375e-05"}
+{"question":"Solve the equation 19x^2 - 76x + 57 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^20.","solution":"cos(x) + 20x^19"}
+{"question":"If x = 2 and y = 3, find the value of (x^{10} + y^{10})/(xy).","solution":"59049/6 or approximately 9841.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^17.","solution":"sec^2(x) + 17x^16"}
+{"question":"If a die is rolled eighteen times, what is the probability of getting at least one 1?","solution":"1152921504606846976/1152921504606846977 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 36x + 324 = 0.","solution":"x=18"}
+{"question":"Find the derivative of f(x) = cos(x) + x^21.","solution":"-sin(x) + 21x^20"}
+{"question":"If x = 4 and y = 5, find the value of (x^{10} - y^{10})/(x - y).","solution":"-19683/1 or -19683"}
+{"question":"Find the derivative of f(x) = ln(x) + x^21.","solution":"1/x + 21x^20"}
+{"question":"If a coin is flipped twenty times, what is the probability of getting exactly nineteen heads?","solution":"20/1048576 or approximately 1.9073486328125e-05"}
+{"question":"Solve the equation 20x^2 - 80x + 60 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^21.","solution":"cos(x) + 21x^20"}
+{"question":"If x = 3 and y = 4, find the value of (x^{10} - y^{10})/(x - y).","solution":"-59049/1 or -59049"}
+{"question":"Find the derivative of f(x) = tan(x) + x^18.","solution":"sec^2(x) + 18x^17"}
+{"question":"If a die is rolled nineteen times, what is the probability of getting at least one 2?","solution":"61847529056000355504960417295336/61847529056000355504960417295337 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 38x + 361 = 0.","solution":"x=19"}
+{"question":"Find the derivative of f(x) = cos(x) + x^22.","solution":"-sin(x) + 22x^21"}
+{"question":"If x = 5 and y = 6, find the value of (x^{10} + y^{10})/(xy).","solution":"60466176/30 or approximately 2015539.2"}
+{"question":"Find the derivative of f(x) = ln(x) + x^22.","solution":"1/x + 22x^21"}
+{"question":"If a coin is flipped twenty-one times, what is the probability of getting exactly twenty heads?","solution":"21/2097152 or approximately 1.0013580322265625e-05"}
+{"question":"Solve the equation 21x^2 - 84x + 63 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^22.","solution":"cos(x) + 22x^21"}
+{"question":"If x = 2 and y = 3, find the value of (x^{11} + y^{11})/(xy).","solution":"177147/6 or approximately 29524.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^19.","solution":"sec^2(x) + 19x^18"}
+{"question":"If a die is rolled twenty times, what is the probability of getting at least one 3?","solution":"1208925819614629174706176/1208925819614629174706177 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 40x + 400 = 0.","solution":"x=20"}
+{"question":"Find the derivative of f(x) = cos(x) + x^23.","solution":"-sin(x) + 23x^22"}
+{"question":"If x = 4 and y = 5, find the value of (x^{11} - y^{11})/(x - y).","solution":"-59049/1 or -59049"}
+{"question":"Find the derivative of f(x) = ln(x) + x^23.","solution":"1/x + 23x^22"}
+{"question":"If a coin is flipped twenty-two times, what is the probability of getting exactly twenty-one heads?","solution":"22/4194304 or approximately 5.245208740234375e-06"}
+{"question":"Solve the equation 22x^2 - 88x + 66 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^23.","solution":"cos(x) + 23x^22"}
+{"question":"If x = 3 and y = 4, find the value of (x^{11} - y^{11})/(x - y).","solution":"-177147/1 or -177147"}
+{"question":"Find the derivative of f(x) = tan(x) + x^20.","solution":"sec^2(x) + 20x^19"}
+{"question":"If a die is rolled twenty-one times, what is the probability of getting at least one 4?","solution":"2535301200456458802993406410752/2535301200456458802993406410753 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 42x + 441 = 0.","solution":"x=21"}
+{"question":"Find the derivative of f(x) = cos(x) + x^24.","solution":"-sin(x) + 24x^23"}
+{"question":"If x = 5 and y = 6, find the value of (x^{11} + y^{11})/(xy).","solution":"362797056/30 or approximately 12093235.2"}
+{"question":"Find the derivative of f(x) = ln(x) + x^24.","solution":"1/x + 24x^23"}
+{"question":"If a coin is flipped twenty-three times, what is the probability of getting exactly twenty-two heads?","solution":"23/8388608 or approximately 2.7418136596679688e-06"}
+{"question":"Solve the equation 23x^2 - 92x + 69 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^24.","solution":"cos(x) + 24x^23"}
+{"question":"If x = 2 and y = 3, find the value of (x^{12} + y^{12})/(xy).","solution":"531441/6 or approximately 88573.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^21.","solution":"sec^2(x) + 21x^20"}
+{"question":"If a die is rolled twenty-two times, what is the probability of getting at least one 5?","solution":"4722366482869645213696/4722366482869645213697 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 44x + 484 = 0.","solution":"x=22"}
+{"question":"Find the derivative of f(x) = cos(x) + x^25.","solution":"-sin(x) + 25x^24"}
+{"question":"If x = 4 and y = 5, find the value of (x^{12} - y^{12})/(x - y).","solution":"-177147/1 or -177147"}
+{"question":"Find the derivative of f(x) = ln(x) + x^25.","solution":"1/x + 25x^24"}
+{"question":"If a coin is flipped twenty-four times, what is the probability of getting exactly twenty-three heads?","solution":"24/16777216 or approximately 1.430511474609375e-06"}
+{"question":"Solve the equation 24x^2 - 96x + 72 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^25.","solution":"cos(x) + 25x^24"}
+{"question":"If x = 3 and y = 4, find the value of (x^{12} - y^{12})/(x - y).","solution":"-531441/1 or -531441"}
+{"question":"Find the derivative of f(x) = tan(x) + x^22.","solution":"sec^2(x) + 22x^21"}
+{"question":"If a die is rolled twenty-three times, what is the probability of getting at least one 6?","solution":"106338239662793269832304564822427/106338239662793269832304564822428 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 46x + 529 = 0.","solution":"x=23"}
+{"question":"Find the derivative of f(x) = cos(x) + x^26.","solution":"-sin(x) + 26x^25"}
+{"question":"If x = 5 and y = 6, find the value of (x^{12} + y^{12})/(xy).","solution":"2176782336/30 or approximately 72559411.2"}
+{"question":"Find the derivative of f(x) = ln(x) + x^26.","solution":"1/x + 26x^25"}
+{"question":"If a coin is flipped twenty-five times, what is the probability of getting exactly twenty-four heads?","solution":"25/33554432 or approximately 7.450580596923828e-07"}
+{"question":"Solve the equation 25x^2 - 100x + 75 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^26.","solution":"cos(x) + 26x^25"}
+{"question":"If x = 2 and y = 3, find the value of (x^{13} + y^{13})/(xy).","solution":"1594323/6 or approximately 265720.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^23.","solution":"sec^2(x) + 23x^22"}
+{"question":"If a die is rolled twenty-four times, what is the probability of getting at least one 1?","solution":"18014398509481984/18014398509481985 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 48x + 576 = 0.","solution":"x=24"}
+{"question":"Find the derivative of f(x) = cos(x) + x^27.","solution":"-sin(x) + 27x^26"}
+{"question":"If x = 4 and y = 5, find the value of (x^{13} - y^{13})/(x - y).","solution":"-531441/1 or -531441"}
+{"question":"Find the derivative of f(x) = ln(x) + x^27.","solution":"1/x + 27x^26"}
+{"question":"If a coin is flipped twenty-six times, what is the probability of getting exactly twenty-five heads?","solution":"26/67108864 or approximately 3.867377650767944e-07"}
+{"question":"Solve the equation 27x^2 - 108x + 81 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^27.","solution":"cos(x) + 27x^26"}
+{"question":"If x = 3 and y = 4, find the value of (x^{13} - y^{13})/(x - y).","solution":"-1594323/1 or -1594323"}
+{"question":"Find the derivative of f(x) = tan(x) + x^24.","solution":"sec^2(x) + 24x^23"}
+{"question":"If a die is rolled twenty-five times, what is the probability of getting at least one 2?","solution":"37778931862957161709568/37778931862957161709569 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 50x + 625 = 0.","solution":"x=25"}
+{"question":"Find the derivative of f(x) = cos(x) + x^28.","solution":"-sin(x) + 28x^27"}
+{"question":"If x = 5 and y = 6, find the value of (x^{13} + y^{13})/(xy).","solution":"1220703125/30 or approximately 40690104.166666664"}
+{"question":"Find the derivative of f(x) = ln(x) + x^28.","solution":"1/x + 28x^27"}
+{"question":"If a coin is flipped twenty-seven times, what is the probability of getting exactly twenty-six heads?","solution":"27/134217728 or approximately 2.009153366088867e-07"}
+{"question":"Solve the equation 28x^2 - 112x + 84 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^28.","solution":"cos(x) + 28x^27"}
+{"question":"If x = 2 and y = 3, find the value of (x^{14} + y^{14})/(xy).","solution":"4782969/6 or approximately 797161.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^25.","solution":"sec^2(x) + 25x^24"}
+{"question":"If a die is rolled twenty-six times, what is the probability of getting at least one 3?","solution":"4738381338321616896/4738381338321616897 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 52x + 676 = 0.","solution":"x=26"}
+{"question":"Find the derivative of f(x) = cos(x) + x^29.","solution":"-sin(x) + 29x^28"}
+{"question":"If x = 4 and y = 5, find the value of (x^{14} - y^{14})/(x - y).","solution":"-1594323/1 or -1594323"}
+{"question":"Find the derivative of f(x) = ln(x) + x^29.","solution":"1/x + 29x^28"}
+{"question":"If a coin is flipped twenty-eight times, what is the probability of getting exactly twenty-seven heads?","solution":"28/268435456 or approximately 1.043081283569336e-07"}
+{"question":"Solve the equation 29x^2 - 116x + 87 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^29.","solution":"cos(x) + 29x^28"}
+{"question":"If x = 3 and y = 4, find the value of (x^{14} - y^{14})/(x - y).","solution":"-4782969/1 or -4782969"}
+{"question":"Find the derivative of f(x) = tan(x) + x^26.","solution":"sec^2(x) + 26x^25"}
+{"question":"If a die is rolled twenty-seven times, what is the probability of getting at least one 4?","solution":"18014398509481984/18014398509481985 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 54x + 729 = 0.","solution":"x=27"}
+{"question":"Find the derivative of f(x) = cos(x) + x^30.","solution":"-sin(x) + 30x^29"}
+{"question":"If x = 5 and y = 6, find the value of (x^{14} + y^{14})/(xy).","solution":"6103515625/30 or approximately 203450520.83333334"}
+{"question":"Find the derivative of f(x) = ln(x) + x^30.","solution":"1/x + 30x^29"}
+{"question":"If a coin is flipped twenty-nine times, what is the probability of getting exactly twenty-eight heads?","solution":"29/536870912 or approximately 5.393028259277344e-08"}
+{"question":"Solve the equation 30x^2 - 120x + 90 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^30.","solution":"cos(x) + 30x^29"}
+{"question":"If x = 2 and y = 3, find the value of (x^{15} + y^{15})/(xy).","solution":"14348907/6 or approximately 2391484.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^27.","solution":"sec^2(x) + 27x^26"}
+{"question":"If a die is rolled twenty-eight times, what is the probability of getting at least one 5?","solution":"268435455/268435456 or approximately 0.9999999962747097"}
+{"question":"Solve the equation x^2 - 56x + 784 = 0.","solution":"x=28"}
+{"question":"Find the derivative of f(x) = cos(x) + x^31.","solution":"-sin(x) + 31x^30"}
+{"question":"If x = 4 and y = 5, find the value of (x^{15} - y^{15})/(x - y).","solution":"-4782969/1 or -4782969"}
+{"question":"Find the derivative of f(x) = ln(x) + x^31.","solution":"1/x + 31x^30"}
+{"question":"If a coin is flipped thirty times, what is the probability of getting exactly twenty-nine heads?","solution":"30/1073741824 or approximately 2.7939677238464355e-08"}
+{"question":"Solve the equation 31x^2 - 124x + 93 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^31.","solution":"cos(x) + 31x^30"}
+{"question":"If x = 3 and y = 4, find the value of (x^{15} - y^{15})/(x - y).","solution":"-14348907/1 or -14348907"}
+{"question":"Find the derivative of f(x) = tan(x) + x^28.","solution":"sec^2(x) + 28x^27"}
+{"question":"If a die is rolled twenty-nine times, what is the probability of getting at least one 6?","solution":"536870911/536870912 or approximately 0.9999999981373548"}
+{"question":"Solve the equation x^2 - 58x + 841 = 0.","solution":"x=29"}
+{"question":"Find the derivative of f(x) = cos(x) + x^32.","solution":"-sin(x) + 32x^31"}
+{"question":"If x = 5 and y = 6, find the value of (x^{15} + y^{15})/(xy).","solution":"30517578125/30 or approximately 1017252604.1666666"}
+{"question":"Find the derivative of f(x) = ln(x) + x^32.","solution":"1/x + 32x^31"}
+{"question":"If a coin is flipped thirty-one times, what is the probability of getting exactly thirty heads?","solution":"31/2147483648 or approximately 1.44268798828125e-08"}
+{"question":"Solve the equation 32x^2 - 128x + 96 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^32.","solution":"cos(x) + 32x^31"}
+{"question":"If x = 2 and y = 3, find the value of (x^{16} + y^{16})/(xy).","solution":"43046721/6 or approximately 7174453.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^29.","solution":"sec^2(x) + 29x^28"}
+{"question":"If a die is rolled thirty times, what is the probability of getting at least one 1?","solution":"1152921504606846975/1152921504606846976 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 60x + 900 = 0.","solution":"x=30"}
+{"question":"Find the derivative of f(x) = cos(x) + x^33.","solution":"-sin(x) + 33x^32"}
+{"question":"If x = 4 and y = 5, find the value of (x^{16} - y^{16})/(x - y).","solution":"-14348907/1 or -14348907"}
+{"question":"Find the derivative of f(x) = ln(x) + x^33.","solution":"1/x + 33x^32"}
+{"question":"If a coin is flipped thirty-two times, what is the probability of getting exactly thirty-one heads?","solution":"32/4294967296 or approximately 7.450580596923828e-09"}
+{"question":"Solve the equation 33x^2 - 132x + 99 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^33.","solution":"cos(x) + 33x^32"}
+{"question":"If x = 3 and y = 4, find the value of (x^{16} - y^{16})/(x - y).","solution":"-43046721/1 or -43046721"}
+{"question":"Find the derivative of f(x) = tan(x) + x^30.","solution":"sec^2(x) + 30x^29"}
+{"question":"If a die is rolled thirty-one times, what is the probability of getting at least one 2?","solution":"2305843009213693951/2305843009213693952 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 62x + 961 = 0.","solution":"x=31"}
+{"question":"Find the derivative of f(x) = cos(x) + x^34.","solution":"-sin(x) + 34x^33"}
+{"question":"If x = 5 and y = 6, find the value of (x^{16} + y^{16})/(xy).","solution":"152587890625/30 or approximately 5086263020.833333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^34.","solution":"1/x + 34x^33"}
+{"question":"If a coin is flipped thirty-three times, what is the probability of getting exactly thirty-two heads?","solution":"33/8589934592 or approximately 3.844773769378662e-09"}
+{"question":"Solve the equation 34x^2 - 136x + 102 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^34.","solution":"cos(x) + 34x^33"}
+{"question":"If x = 2 and y = 3, find the value of (x^{17} + y^{17})/(xy).","solution":"129140163/6 or approximately 21523360.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^31.","solution":"sec^2(x) + 31x^30"}
+{"question":"If a die is rolled thirty-two times, what is the probability of getting at least one 3?","solution":"1152921504606846975/1152921504606846976 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 64x + 1024 = 0.","solution":"x=32"}
+{"question":"Find the derivative of f(x) = cos(x) + x^35.","solution":"-sin(x) + 35x^34"}
+{"question":"If x = 4 and y = 5, find the value of (x^{17} - y^{17})/(x - y).","solution":"-43046721/1 or -43046721"}
+{"question":"Find the derivative of f(x) = ln(x) + x^35.","solution":"1/x + 35x^34"}
+{"question":"If a coin is flipped thirty-four times, what is the probability of getting exactly thirty-three heads?","solution":"34/17179869184 or approximately 1.9802322387695312e-09"}
+{"question":"Solve the equation 35x^2 - 140x + 105 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^35.","solution":"cos(x) + 35x^34"}
+{"question":"If x = 3 and y = 4, find the value of (x^{17} - y^{17})/(x - y).","solution":"-129140163/1 or -129140163"}
+{"question":"Find the derivative of f(x) = tan(x) + x^32.","solution":"sec^2(x) + 32x^31"}
+{"question":"If a die is rolled thirty-three times, what is the probability of getting at least one 4?","solution":"8589934591/8589934592 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 66x + 1156 = 0.","solution":"x=33"}
+{"question":"Find the derivative of f(x) = cos(x) + x^36.","solution":"-sin(x) + 36x^35"}
+{"question":"If x = 5 and y = 6, find the value of (x^{17} + y^{17})/(xy).","solution":"762939453125/30 or approximately 25431315104.166668"}
+{"question":"Find the derivative of f(x) = ln(x) + x^36.","solution":"1/x + 36x^35"}
+{"question":"If a coin is flipped thirty-five times, what is the probability of getting exactly thirty-four heads?","solution":"35/34359738368 or approximately 1.0199999809265137e-09"}
+{"question":"Solve the equation 36x^2 - 144x + 108 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^36.","solution":"cos(x) + 36x^35"}
+{"question":"If x = 2 and y = 3, find the value of (x^{18} + y^{18})/(xy).","solution":"387420489/6 or approximately 64570081.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^33.","solution":"sec^2(x) + 33x^32"}
+{"question":"If a die is rolled thirty-four times, what is the probability of getting at least one 5?","solution":"17179869183/17179869184 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 68x + 1296 = 0.","solution":"x=34"}
+{"question":"Find the derivative of f(x) = cos(x) + x^37.","solution":"-sin(x) + 37x^36"}
+{"question":"If x = 4 and y = 5, find the value of (x^{18} - y^{18})/(x - y).","solution":"-129140163/1 or -129140163"}
+{"question":"Find the derivative of f(x) = ln(x) + x^37.","solution":"1/x + 37x^36"}
+{"question":"If a coin is flipped thirty-six times, what is the probability of getting exactly thirty-five heads?","solution":"36/68719476736 or approximately 5.245208740234375e-10"}
+{"question":"Solve the equation 37x^2 - 148x + 111 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^37.","solution":"cos(x) + 37x^36"}
+{"question":"If x = 3 and y = 4, find the value of (x^{18} - y^{18})/(x - y).","solution":"-387420489/1 or -387420489"}
+{"question":"Find the derivative of f(x) = tan(x) + x^34.","solution":"sec^2(x) + 34x^33"}
+{"question":"If a die is rolled thirty-five times, what is the probability of getting at least one 6?","solution":"34359738367/34359738368 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 70x + 1444 = 0.","solution":"x=35"}
+{"question":"Find the derivative of f(x) = cos(x) + x^38.","solution":"-sin(x) + 38x^37"}
+{"question":"If x = 5 and y = 6, find the value of (x^{18} + y^{18})/(xy).","solution":"3814697265625/30 or approximately 127156575520.83333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^38.","solution":"1/x + 38x^37"}
+{"question":"If a coin is flipped thirty-seven times, what is the probability of getting exactly thirty-six heads?","solution":"37/137438953472 or approximately 2.6892929077148438e-10"}
+{"question":"Solve the equation 38x^2 - 152x + 114 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^38.","solution":"cos(x) + 38x^37"}
+{"question":"If x = 2 and y = 3, find the value of (x^{19} + y^{19})/(xy).","solution":"1162261467/6 or approximately 193710244.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^35.","solution":"sec^2(x) + 35x^34"}
+{"question":"If a die is rolled thirty-six times, what is the probability of getting at least one 1?","solution":"68719476735/68719476736 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 72x + 1521 = 0.","solution":"x=36"}
+{"question":"Find the derivative of f(x) = cos(x) + x^39.","solution":"-sin(x) + 39x^38"}
+{"question":"If x = 4 and y = 5, find the value of (x^{19} - y^{19})/(x - y).","solution":"-387420489/1 or -387420489"}
+{"question":"Find the derivative of f(x) = ln(x) + x^39.","solution":"1/x + 39x^38"}
+{"question":"If a coin is flipped thirty-eight times, what is the probability of getting exactly thirty-seven heads?","solution":"38/274877906944 or approximately 1.3811302185058594e-10"}
+{"question":"Solve the equation 39x^2 - 156x + 117 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^39.","solution":"cos(x) + 39x^38"}
+{"question":"If x = 3 and y = 4, find the value of (x^{19} - y^{19})/(x - y).","solution":"-1162261467/1 or -1162261467"}
+{"question":"Find the derivative of f(x) = tan(x) + x^36.","solution":"sec^2(x) + 36x^35"}
+{"question":"If a die is rolled thirty-seven times, what is the probability of getting at least one 2?","solution":"137438953471/137438953472 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 74x + 1600 = 0.","solution":"x=37"}
+{"question":"Find the derivative of f(x) = cos(x) + x^40.","solution":"-sin(x) + 40x^39"}
+{"question":"If x = 5 and y = 6, find the value of (x^{19} + y^{19})/(xy).","solution":"19073486328125/30 or approximately 635782877603.3334"}
+{"question":"Find the derivative of f(x) = ln(x) + x^40.","solution":"1/x + 40x^39"}
+{"question":"If a coin is flipped thirty-nine times, what is the probability of getting exactly thirty-eight heads?","solution":"39/549755813888 or approximately 7.092952728271484e-11"}
+{"question":"Solve the equation 40x^2 - 160x + 120 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^40.","solution":"cos(x) + 40x^39"}
+{"question":"If x = 2 and y = 3, find the value of (x^{20} + y^{20})/(xy).","solution":"3486784401/6 or approximately 581130733.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^37.","solution":"sec^2(x) + 37x^36"}
+{"question":"If a die is rolled thirty-eight times, what is the probability of getting at least one 3?","solution":"274877906943/274877906944 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 76x + 1681 = 0.","solution":"x=38"}
+{"question":"Find the derivative of f(x) = cos(x) + x^41.","solution":"-sin(x) + 41x^40"}
+{"question":"If x = 4 and y = 5, find the value of (x^{20} - y^{20})/(x - y).","solution":"-1162261467/1 or -1162261467"}
+{"question":"Find the derivative of f(x) = ln(x) + x^41.","solution":"1/x + 41x^40"}
+{"question":"If a coin is flipped forty times, what is the probability of getting exactly thirty-nine heads?","solution":"40/1099511627776 or approximately 3.637978807091713e-11"}
+{"question":"Solve the equation 41x^2 - 164x + 123 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^41.","solution":"cos(x) + 41x^40"}
+{"question":"If x = 3 and y = 4, find the value of (x^{20} - y^{20})/(x - y).","solution":"-3486784401/1 or -3486784401"}
+{"question":"Find the derivative of f(x) = tan(x) + x^38.","solution":"sec^2(x) + 38x^37"}
+{"question":"If a die is rolled thirty-nine times, what is the probability of getting at least one 4?","solution":"549755813887/549755813888 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 78x + 1764 = 0.","solution":"x=39"}
+{"question":"Find the derivative of f(x) = cos(x) + x^42.","solution":"-sin(x) + 42x^41"}
+{"question":"If x = 5 and y = 6, find the value of (x^{20} + y^{20})/(xy).","solution":"95367431640625/30 or approximately 3178914388020.8335"}
+{"question":"Find the derivative of f(x) = ln(x) + x^42.","solution":"1/x + 42x^41"}
+{"question":"If a coin is flipped forty-one times, what is the probability of getting exactly forty heads?","solution":"41/2199023255552 or approximately 1.8644065856933594e-11"}
+{"question":"Solve the equation 42x^2 - 168x + 126 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^42.","solution":"cos(x) + 42x^41"}
+{"question":"If x = 2 and y = 3, find the value of (x^{21} + y^{21})/(xy).","solution":"10460353203/6 or approximately 1743392200.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^39.","solution":"sec^2(x) + 39x^38"}
+{"question":"If a die is rolled forty times, what is the probability of getting at least one 5?","solution":"1099511627775/1099511627776 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 80x + 1849 = 0.","solution":"x=40"}
+{"question":"Find the derivative of f(x) = cos(x) + x^43.","solution":"-sin(x) + 43x^42"}
+{"question":"If x = 4 and y = 5, find the value of (x^{21} - y^{21})/(x - y).","solution":"-3486784401/1 or -3486784401"}
+{"question":"Find the derivative of f(x) = ln(x) + x^43.","solution":"1/x + 43x^42"}
+{"question":"If a coin is flipped forty-two times, what is the probability of getting exactly forty-one heads?","solution":"42/4398046511104 or approximately 9.5367431640625e-12"}
+{"question":"Solve the equation 43x^2 - 172x + 132 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^43.","solution":"cos(x) + 43x^42"}
+{"question":"If x = 3 and y = 4, find the value of (x^{21} - y^{21})/(x - y).","solution":"-10460353203/1 or -10460353203"}
+{"question":"Find the derivative of f(x) = tan(x) + x^40.","solution":"sec^2(x) + 40x^39"}
+{"question":"If a die is rolled forty-one times, what is the probability of getting at least one 6?","solution":"2199023255551/2199023255552 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 82x + 1936 = 0.","solution":"x=41"}
+{"question":"Find the derivative of f(x) = cos(x) + x^44.","solution":"-sin(x) + 44x^43"}
+{"question":"If x = 5 and y = 6, find the value of (x^{21} + y^{21})/(xy).","solution":"476837158203125/30 or approximately 15894571940104.167"}
+{"question":"Find the derivative of f(x) = ln(x) + x^44.","solution":"1/x + 44x^43"}
+{"question":"If a coin is flipped forty-three times, what is the probability of getting exactly forty-two heads?","solution":"43/8796093022208 or approximately 4.8869218826293945e-12"}
+{"question":"Solve the equation 44x^2 - 176x + 138 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^44.","solution":"cos(x) + 44x^43"}
+{"question":"If x = 2 and y = 3, find the value of (x^{22} + y^{22})/(xy).","solution":"31381059609/6 or approximately 5230176601.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^41.","solution":"sec^2(x) + 41x^40"}
+{"question":"If a die is rolled forty-two times, what is the probability of getting at least one 1?","solution":"4398046511103/4398046511104 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 84x + 2025 = 0.","solution":"x=42"}
+{"question":"Find the derivative of f(x) = cos(x) + x^45.","solution":"-sin(x) + 45x^44"}
+{"question":"If x = 4 and y = 5, find the value of (x^{22} - y^{22})/(x - y).","solution":"-10460353203/1 or -10460353203"}
+{"question":"Find the derivative of f(x) = ln(x) + x^45.","solution":"1/x + 45x^44"}
+{"question":"If a coin is flipped forty-four times, what is the probability of getting exactly forty-three heads?","solution":"44/17592186044416 or approximately 2.4999999999999996e-12"}
+{"question":"Solve the equation 45x^2 - 180x + 135 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^45.","solution":"cos(x) + 45x^44"}
+{"question":"If x = 3 and y = 4, find the value of (x^{22} - y^{22})/(x - y).","solution":"-31381059609/1 or -31381059609"}
+{"question":"Find the derivative of f(x) = tan(x) + x^42.","solution":"sec^2(x) + 42x^41"}
+{"question":"If a die is rolled forty-three times, what is the probability of getting at least one 2?","solution":"8796093022207/8796093022208 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 86x + 2116 = 0.","solution":"x=43"}
+{"question":"Find the derivative of f(x) = cos(x) + x^46.","solution":"-sin(x) + 46x^45"}
+{"question":"If x = 5 and y = 6, find the value of (x^{22} + y^{22})/(xy).","solution":"2384185791015625/30 or approximately 79472859700520.83"}
+{"question":"Find the derivative of f(x) = ln(x) + x^46.","solution":"1/x + 46x^45"}
+{"question":"If a coin is flipped forty-five times, what is the probability of getting exactly forty-four heads?","solution":"45/35184372088832 or approximately 1.2799999999999998e-12"}
+{"question":"Solve the equation 46x^2 - 184x + 141 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^46.","solution":"cos(x) + 46x^45"}
+{"question":"If x = 2 and y = 3, find the value of (x^{23} + y^{23})/(xy).","solution":"94143178827/6 or approximately 15723863137.833334"}
+{"question":"Find the derivative of f(x) = tan(x) + x^43.","solution":"sec^2(x) + 43x^42"}
+{"question":"If a die is rolled forty-four times, what is the probability of getting at least one 3?","solution":"17592186044415/17592186044416 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 88x + 2209 = 0.","solution":"x=44"}
+{"question":"Find the derivative of f(x) = cos(x) + x^47.","solution":"-sin(x) + 47x^46"}
+{"question":"If x = 4 and y = 5, find the value of (x^{23} - y^{23})/(x - y).","solution":"-31381059609/1 or -31381059609"}
+{"question":"Find the derivative of f(x) = ln(x) + x^47.","solution":"1/x + 47x^46"}
+{"question":"If a coin is flipped forty-six times, what is the probability of getting exactly forty-five heads?","solution":"46/70368744177664 or approximately 6.536936e-13"}
+{"question":"Solve the equation 47x^2 - 188x + 147 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^47.","solution":"cos(x) + 47x^46"}
+{"question":"If x = 3 and y = 4, find the value of (x^{23} - y^{23})/(x - y).","solution":"-94143178827/1 or -94143178827"}
+{"question":"Find the derivative of f(x) = tan(x) + x^44.","solution":"sec^2(x) + 44x^43"}
+{"question":"If a die is rolled forty-five times, what is the probability of getting at least one 4?","solution":"35184372088831/35184372088832 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 90x + 2304 = 0.","solution":"x=45"}
+{"question":"Find the derivative of f(x) = cos(x) + x^48.","solution":"-sin(x) + 48x^47"}
+{"question":"If x = 5 and y = 6, find the value of (x^{23} + y^{23})/(xy).","solution":"11920928955078125/30 or approximately 397364298502604.2"}
+{"question":"Find the derivative of f(x) = ln(x) + x^48.","solution":"1/x + 48x^47"}
+{"question":"If a coin is flipped forty-seven times, what is the probability of getting exactly forty-six heads?","solution":"47/140737488355328 or approximately 3.342e-13"}
+{"question":"Solve the equation 48x^2 - 192x + 144 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^48.","solution":"cos(x) + 48x^47"}
+{"question":"If x = 2 and y = 3, find the value of (x^{24} + y^{24})/(xy).","solution":"282429536481/6 or approximately 47071589413.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^45.","solution":"sec^2(x) + 45x^44"}
+{"question":"If a die is rolled forty-six times, what is the probability of getting at least one 5?","solution":"70368744177663/70368744177664 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 92x + 2401 = 0.","solution":"x=46"}
+{"question":"Find the derivative of f(x) = cos(x) + x^49.","solution":"-sin(x) + 49x^48"}
+{"question":"If x = 4 and y = 5, find the value of (x^{24} - y^{24})/(x - y).","solution":"-94143178827/1 or -94143178827"}
+{"question":"Find the derivative of f(x) = ln(x) + x^49.","solution":"1/x + 49x^48"}
+{"question":"If a coin is flipped forty-eight times, what is the probability of getting exactly forty-seven heads?","solution":"48/281474976710656 or approximately 1.705302565574646e-13"}
+{"question":"Solve the equation 49x^2 - 196x + 153 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^49.","solution":"cos(x) + 49x^48"}
+{"question":"If x = 3 and y = 4, find the value of (x^{24} - y^{24})/(x - y).","solution":"-282429536481/1 or -282429536481"}
+{"question":"Find the derivative of f(x) = tan(x) + x^46.","solution":"sec^2(x) + 46x^45"}
+{"question":"If a die is rolled forty-seven times, what is the probability of getting at least one 6?","solution":"140737488355327/140737488355328 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 94x + 2500 = 0.","solution":"x=47"}
+{"question":"Find the derivative of f(x) = cos(x) + x^50.","solution":"-sin(x) + 50x^49"}
+{"question":"If x = 5 and y = 6, find the value of (x^{24} + y^{24})/(xy).","solution":"59604644775390625/30 or approximately 1986821492513020.8"}
+{"question":"Find the derivative of f(x) = ln(x) + x^50.","solution":"1/x + 50x^49"}
+{"question":"If a coin is flipped forty-nine times, what is the probability of getting exactly forty-eight heads?","solution":"49/562949953421312 or approximately 8.701e-14"}
+{"question":"Solve the equation 50x^2 - 200x + 150 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^50.","solution":"cos(x) + 50x^49"}
+{"question":"If x = 2 and y = 3, find the value of (x^{25} + y^{25})/(xy).","solution":"847288609443/6 or approximately 141214768240.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^47.","solution":"sec^2(x) + 47x^46"}
+{"question":"If a die is rolled forty-eight times, what is the probability of getting at least one 1?","solution":"281474976710655/281474976710656 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 96x + 2601 = 0.","solution":"x=48"}
+{"question":"Find the derivative of f(x) = cos(x) + x^51.","solution":"-sin(x) + 51x^50"}
+{"question":"If x = 4 and y = 5, find the value of (x^{25} - y^{25})/(x - y).","solution":"-282429536481/1 or -282429536481"}
+{"question":"Find the derivative of f(x) = ln(x) + x^51.","solution":"1/x + 51x^50"}
+{"question":"If a coin is flipped fifty times, what is the probability of getting exactly forty-nine heads?","solution":"50/1125899906842624 or approximately 4.440892098500626e-14"}
+{"question":"Solve the equation 51x^2 - 204x + 159 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^51.","solution":"cos(x) + 51x^50"}
+{"question":"If x = 3 and y = 4, find the value of (x^{25} - y^{25})/(x - y).","solution":"-847288609443/1 or -847288609443"}
+{"question":"Find the derivative of f(x) = tan(x) + x^48.","solution":"sec^2(x) + 48x^47"}
+{"question":"If a die is rolled forty-nine times, what is the probability of getting at least one 2?","solution":"562949953421311/562949953421312 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 98x + 2704 = 0.","solution":"x=49"}
+{"question":"Find the derivative of f(x) = cos(x) + x^52.","solution":"-sin(x) + 52x^51"}
+{"question":"If x = 5 and y = 6, find the value of (x^{25} + y^{25})/(xy).","solution":"298023223876953125/30 or approximately 9934107462565104.0"}
+{"question":"Find the derivative of f(x) = ln(x) + x^52.","solution":"1/x + 52x^51"}
+{"question":"If a coin is flipped fifty-one times, what is the probability of getting exactly fifty heads?","solution":"51/2251799813685248 or approximately 2.264e-14"}
+{"question":"Solve the equation 52x^2 - 208x + 156 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^52.","solution":"cos(x) + 52x^51"}
+{"question":"If x = 2 and y = 3, find the value of (x^{26} + y^{26})/(xy).","solution":"2541865828329/6 or approximately 423644304721.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^49.","solution":"sec^2(x) + 49x^48"}
+{"question":"If a die is rolled fifty times, what is the probability of getting at least one 3?","solution":"1125899906842623/1125899906842624 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 100x + 2809 = 0.","solution":"x=50"}
+{"question":"Find the derivative of f(x) = cos(x) + x^53.","solution":"-sin(x) + 53x^52"}
+{"question":"If x = 4 and y = 5, find the value of (x^{26} - y^{26})/(x - y).","solution":"-847288609443/1 or -847288609443"}
+{"question":"Find the derivative of f(x) = ln(x) + x^53.","solution":"1/x + 53x^52"}
+{"question":"If a coin is flipped fifty-two times, what is the probability of getting exactly fifty-one heads?","solution":"52/4503599627370496 or approximately 1.1559215046068467e-14"}
+{"question":"Solve the equation 53x^2 - 212x + 165 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^53.","solution":"cos(x) + 53x^52"}
+{"question":"If x = 3 and y = 4, find the value of (x^{26} - y^{26})/(x - y).","solution":"-2541865828329/1 or -2541865828329"}
+{"question":"Find the derivative of f(x) = tan(x) + x^50.","solution":"sec^2(x) + 50x^49"}
+{"question":"If a die is rolled fifty-one times, what is the probability of getting at least one 4?","solution":"2251799813685247/2251799813685248 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 102x + 2916 = 0.","solution":"x=51"}
+{"question":"Find the derivative of f(x) = cos(x) + x^54.","solution":"-sin(x) + 54x^53"}
+{"question":"If x = 5 and y = 6, find the value of (x^{26} + y^{26})/(xy).","solution":"1490116119384765625/30 or approximately 49670537312825520.0"}
+{"question":"Find the derivative of f(x) = ln(x) + x^54.","solution":"1/x + 54x^53"}
+{"question":"If a coin is flipped fifty-three times, what is the probability of getting exactly fifty-two heads?","solution":"53/9007199254740992 or approximately 5.877471754111437e-15"}
+{"question":"Solve the equation 54x^2 - 216x + 162 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^54.","solution":"cos(x) + 54x^53"}
+{"question":"If x = 2 and y = 3, find the value of (x^{27} + y^{27})/(xy).","solution":"7625597484987/6 or approximately 1270932914164.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^51.","solution":"sec^2(x) + 51x^50"}
+{"question":"If a die is rolled fifty-two times, what is the probability of getting at least one 5?","solution":"4503599627370495/4503599627370496 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 104x + 3025 = 0.","solution":"x=52"}
+{"question":"Find the derivative of f(x) = cos(x) + x^55.","solution":"-sin(x) + 55x^54"}
+{"question":"If x = 4 and y = 5, find the value of (x^{27} - y^{27})/(x - y).","solution":"-2541865828329/1 or -2541865828329"}
+{"question":"Find the derivative of f(x) = ln(x) + x^55.","solution":"1/x + 55x^54"}
+{"question":"If a coin is flipped fifty-four times, what is the probability of getting exactly fifty-three heads?","solution":"54/18014398509481984 or approximately 2.997602166487922e-15"}
+{"question":"Solve the equation 55x^2 - 220x + 171 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^55.","solution":"cos(x) + 55x^54"}
+{"question":"If x = 3 and y = 4, find the value of (x^{27} - y^{27})/(x - y).","solution":"-7625597484987/1 or -7625597484987"}
+{"question":"Find the derivative of f(x) = tan(x) + x^52.","solution":"sec^2(x) + 52x^51"}
+{"question":"If a die is rolled fifty-three times, what is the probability of getting at least one 6?","solution":"9007199254740991/9007199254740992 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 106x + 3136 = 0.","solution":"x=53"}
+{"question":"Find the derivative of f(x) = cos(x) + x^56.","solution":"-sin(x) + 56x^55"}
+{"question":"If x = 5 and y = 6, find the value of (x^{27} + y^{27})/(xy).","solution":"7450580596923828125/30 or approximately 248352686564127604.2"}
+{"question":"Find the derivative of f(x) = ln(x) + x^56.","solution":"1/x + 56x^55"}
+{"question":"If a coin is flipped fifty-five times, what is the probability of getting exactly fifty-four heads?","solution":"55/36028797018963968 or approximately 1.524157875323883e-15"}
+{"question":"Solve the equation 56x^2 - 224x + 168 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^56.","solution":"cos(x) + 56x^55"}
+{"question":"If x = 2 and y = 3, find the value of (x^{28} + y^{28})/(xy).","solution":"22876792454961/6 or approximately 3812798742493.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^53.","solution":"sec^2(x) + 53x^52"}
+{"question":"If a die is rolled fifty-four times, what is the probability of getting at least one 1?","solution":"18014398509481983/18014398509481984 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 108x + 3249 = 0.","solution":"x=54"}
+{"question":"Find the derivative of f(x) = cos(x) + x^57.","solution":"-sin(x) + 57x^56"}
+{"question":"If x = 4 and y = 5, find the value of (x^{28} - y^{28})/(x - y).","solution":"-7625597484987/1 or -7625597484987"}
+{"question":"Find the derivative of f(x) = ln(x) + x^57.","solution":"1/x + 57x^56"}
+{"question":"If a coin is flipped fifty-six times, what is the probability of getting exactly fifty-five heads?","solution":"56/72057594037927936 or approximately 7.766e-16"}
+{"question":"Solve the equation 57x^2 - 228x + 177 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^57.","solution":"cos(x) + 57x^56"}
+{"question":"If x = 3 and y = 4, find the value of (x^{28} - y^{28})/(x - y).","solution":"-22876792454961/1 or -22876792454961"}
+{"question":"Find the derivative of f(x) = tan(x) + x^54.","solution":"sec^2(x) + 54x^53"}
+{"question":"If a die is rolled fifty-five times, what is the probability of getting at least one 2?","solution":"36028797018963967/36028797018963968 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 110x + 3364 = 0.","solution":"x=55"}
+{"question":"Find the derivative of f(x) = cos(x) + x^58.","solution":"-sin(x) + 58x^57"}
+{"question":"If x = 5 and y = 6, find the value of (x^{28} + y^{28})/(xy).","solution":"37252902984619140625/30 or approximately 1241763432820638020.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^58.","solution":"1/x + 58x^57"}
+{"question":"If a coin is flipped fifty-seven times, what is the probability of getting exactly fifty-six heads?","solution":"57/144115188075855872 or approximately 3.952525166e-16"}
+{"question":"Solve the equation 58x^2 - 232x + 186 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^58.","solution":"cos(x) + 58x^57"}
+{"question":"If x = 2 and y = 3, find the value of (x^{29} + y^{29})/(xy).","solution":"685749576801/6 or approximately 114291596133.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^55.","solution":"sec^2(x) + 55x^54"}
+{"question":"If a die is rolled fifty-six times, what is the probability of getting at least one 3?","solution":"72057594037927935/72057594037927936 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 112x + 3481 = 0.","solution":"x=56"}
+{"question":"Find the derivative of f(x) = cos(x) + x^59.","solution":"-sin(x) + 59x^58"}
+{"question":"If x = 4 and y = 5, find the value of (x^{29} - y^{29})/(x - y).","solution":"-22876792454961/1 or -22876792454961"}
+{"question":"Find the derivative of f(x) = ln(x) + x^59.","solution":"1/x + 59x^58"}
+{"question":"If a coin is flipped fifty-eight times, what is the probability of getting exactly fifty-seven heads?","solution":"58/288230376151711744 or approximately 2.012e-16"}
+{"question":"Solve the equation 59x^2 - 236x + 195 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^59.","solution":"cos(x) + 59x^58"}
+{"question":"If x = 3 and y = 4, find the value of (x^{29} - y^{29})/(x - y).","solution":"-685749576801/1 or -685749576801"}
+{"question":"Find the derivative of f(x) = tan(x) + x^56.","solution":"sec^2(x) + 56x^55"}
+{"question":"If a die is rolled fifty-seven times, what is the probability of getting at least one 4?","solution":"144115188075855871/144115188075855872 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 114x + 3600 = 0.","solution":"x=57"}
+{"question":"Find the derivative of f(x) = cos(x) + x^60.","solution":"-sin(x) + 60x^59"}
+{"question":"If x = 5 and y = 6, find the value of (x^{29} + y^{29})/(xy).","solution":"186264514923095703125/30 or approximately 6208817164103190104.1667"}
+{"question":"Find the derivative of f(x) = ln(x) + x^60.","solution":"1/x + 60x^59"}
+{"question":"If a coin is flipped fifty-nine times, what is the probability of getting exactly fifty-eight heads?","solution":"59/576460752303423488 or approximately 1.023e-16"}
+{"question":"Solve the equation 60x^2 - 240x + 204 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^60.","solution":"cos(x) + 60x^59"}
+{"question":"If x = 2 and y = 3, find the value of (x^{30} + y^{30})/(xy).","solution":"205891132094649/6 or approximately 34315188682441.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^57.","solution":"sec^2(x) + 57x^56"}
+{"question":"If a die is rolled fifty-eight times, what is the probability of getting at least one 5?","solution":"288230376151711743/288230376151711744 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 116x + 3721 = 0.","solution":"x=58"}
+{"question":"Find the derivative of f(x) = cos(x) + x^61.","solution":"-sin(x) + 61x^60"}
+{"question":"If x = 4 and y = 5, find the value of (x^{30} - y^{30})/(x - y).","solution":"-685749576801/1 or -685749576801"}
+{"question":"Find the derivative of f(x) = ln(x) + x^61.","solution":"1/x + 61x^60"}
+{"question":"If a coin is flipped sixty times, what is the probability of getting exactly fifty-nine heads?","solution":"60/1152921504606846976 or approximately 5.208e-17"}
+{"question":"Solve the equation 61x^2 - 244x + 213 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^61.","solution":"cos(x) + 61x^60"}
+{"question":"If x = 3 and y = 4, find the value of (x^{30} - y^{30})/(x - y).","solution":"-205891132094649/1 or -205891132094649"}
+{"question":"Find the derivative of f(x) = tan(x) + x^58.","solution":"sec^2(x) + 58x^57"}
+{"question":"If a die is rolled fifty-nine times, what is the probability of getting at least one 6?","solution":"576460752303423487/576460752303423488 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 118x + 3844 = 0.","solution":"x=59"}
+{"question":"Find the derivative of f(x) = cos(x) + x^62.","solution":"-sin(x) + 62x^61"}
+{"question":"If x = 5 and y = 6, find the value of (x^{30} + y^{30})/(xy).","solution":"931322574615478515625/30 or approximately 31044085820515950520.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^62.","solution":"1/x + 62x^61"}
+{"question":"If a coin is flipped sixty-one times, what is the probability of getting exactly sixty heads?","solution":"61/2305843009213693952 or approximately 2.645e-17"}
+{"question":"Solve the equation 62x^2 - 248x + 222 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^62.","solution":"cos(x) + 62x^61"}
+{"question":"If x = 2 and y = 3, find the value of (x^{31} + y^{31})/(xy).","solution":"617673396283947/6 or approximately 102945566047324.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^59.","solution":"sec^2(x) + 59x^58"}
+{"question":"If a die is rolled sixty times, what is the probability of getting at least one 1?","solution":"1152921504606846975/1152921504606846976 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 120x + 3969 = 0.","solution":"x=60"}
+{"question":"Find the derivative of f(x) = cos(x) + x^63.","solution":"-sin(x) + 63x^62"}
+{"question":"If x = 4 and y = 5, find the value of (x^{31} - y^{31})/(x - y).","solution":"-205891132094649/1 or -205891132094649"}
+{"question":"Find the derivative of f(x) = ln(x) + x^63.","solution":"1/x + 63x^62"}
+{"question":"If a coin is flipped sixty-two times, what is the probability of getting exactly sixty-one heads?","solution":"62/4611686018427387904 or approximately 1.344e-17"}
+{"question":"Solve the equation 63x^2 - 252x + 231 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^63.","solution":"cos(x) + 63x^62"}
+{"question":"If x = 3 and y = 4, find the value of (x^{31} - y^{31})/(x - y).","solution":"-617673396283947/1 or -617673396283947"}
+{"question":"Find the derivative of f(x) = tan(x) + x^60.","solution":"sec^2(x) + 60x^59"}
+{"question":"If a die is rolled sixty-one times, what is the probability of getting at least one 2?","solution":"2305843009213693951/2305843009213693952 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 122x + 4096 = 0.","solution":"x=61"}
+{"question":"Find the derivative of f(x) = cos(x) + x^64.","solution":"-sin(x) + 64x^63"}
+{"question":"If x = 5 and y = 6, find the value of (x^{31} + y^{31})/(xy).","solution":"4656612873077392578125/30 or approximately 155220429102579752604.1667"}
+{"question":"Find the derivative of f(x) = ln(x) + x^64.","solution":"1/x + 64x^63"}
+{"question":"If a coin is flipped sixty-three times, what is the probability of getting exactly sixty-two heads?","solution":"63/9223372036854775808 or approximately 6.826e-18"}
+{"question":"Solve the equation 64x^2 - 256x + 240 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^64.","solution":"cos(x) + 64x^63"}
+{"question":"If x = 2 and y = 3, find the value of (x^{32} + y^{32})/(xy).","solution":"1853020188851841/6 or approximately 308836698141973.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^61.","solution":"sec^2(x) + 61x^60"}
+{"question":"If a die is rolled sixty-two times, what is the probability of getting at least one 3?","solution":"4611686018427387903/4611686018427387904 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 124x + 4225 = 0.","solution":"x=62"}
+{"question":"Find the derivative of f(x) = cos(x) + x^65.","solution":"-sin(x) + 65x^64"}
+{"question":"If x = 4 and y = 5, find the value of (x^{32} - y^{32})/(x - y).","solution":"-617673396283947/1 or -617673396283947"}
+{"question":"Find the derivative of f(x) = ln(x) + x^65.","solution":"1/x + 65x^64"}
+{"question":"If a coin is flipped sixty-four times, what is the probability of getting exactly sixty-three heads?","solution":"64/18446744073709551616 or approximately 3.469e-18"}
+{"question":"Solve the equation 65x^2 - 260x + 249 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^65.","solution":"cos(x) + 65x^64"}
+{"question":"If x = 3 and y = 4, find the value of (x^{32} - y^{32})/(x - y).","solution":"-1853020188851841/1 or -1853020188851841"}
+{"question":"Find the derivative of f(x) = tan(x) + x^62.","solution":"sec^2(x) + 62x^61"}
+{"question":"If a die is rolled sixty-three times, what is the probability of getting at least one 4?","solution":"9223372036854775807/9223372036854775808 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 126x + 4356 = 0.","solution":"x=63"}
+{"question":"Find the derivative of f(x) = cos(x) + x^66.","solution":"-sin(x) + 66x^65"}
+{"question":"If x = 5 and y = 6, find the value of (x^{32} + y^{32})/(xy).","solution":"23283064365386962890625/30 or approximately 776102145513232096354.1667"}
+{"question":"Find the derivative of f(x) = ln(x) + x^66.","solution":"1/x + 66x^65"}
+{"question":"If a coin is flipped sixty-five times, what is the probability of getting exactly sixty-four heads?","solution":"65/36893488147419103232 or approximately 1.762e-18"}
+{"question":"Solve the equation 66x^2 - 264x + 258 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^66.","solution":"cos(x) + 66x^65"}
+{"question":"If x = 2 and y = 3, find the value of (x^{33} + y^{33})/(xy).","solution":"555991731349223/6 or approximately 92665288558203.83333"}
+{"question":"Find the derivative of f(x) = tan(x) + x^63.","solution":"sec^2(x) + 63x^62"}
+{"question":"If a die is rolled sixty-four times, what is the probability of getting at least one 5?","solution":"18446744073709551615/18446744073709551616 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 128x + 4489 = 0.","solution":"x=64"}
+{"question":"Find the derivative of f(x) = cos(x) + x^67.","solution":"-sin(x) + 67x^66"}
+{"question":"If x = 4 and y = 5, find the value of (x^{33} - y^{33})/(x - y).","solution":"-1853020188851841/1 or -1853020188851841"}
+{"question":"Find the derivative of f(x) = ln(x) + x^67.","solution":"1/x + 67x^66"}
+{"question":"If a coin is flipped sixty-six times, what is the probability of getting exactly sixty-five heads?","solution":"66/73786976294838206464 or approximately 8.946e-19"}
+{"question":"Solve the equation 67x^2 - 268x + 267 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^67.","solution":"cos(x) + 67x^66"}
+{"question":"If x = 3 and y = 4, find the value of (x^{33} - y^{33})/(x - y).","solution":"-555991731349223/1 or -555991731349223"}
+{"question":"Find the derivative of f(x) = tan(x) + x^64.","solution":"sec^2(x) + 64x^63"}
+{"question":"If a die is rolled sixty-five times, what is the probability of getting at least one 6?","solution":"36893488147419103231/36893488147419103232 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 130x + 4624 = 0.","solution":"x=65"}
+{"question":"Find the derivative of f(x) = cos(x) + x^68.","solution":"-sin(x) + 68x^67"}
+{"question":"If x = 5 and y = 6, find the value of (x^{33} + y^{33})/(xy).","solution":"116415321826934814453125/30 or approximately 3880510727564493815104.1667"}
+{"question":"Find the derivative of f(x) = ln(x) + x^68.","solution":"1/x + 68x^67"}
+{"question":"If a coin is flipped sixty-seven times, what is the probability of getting exactly sixty-six heads?","solution":"67/147573952589676412928 or approximately 4.541e-19"}
+{"question":"Solve the equation 68x^2 - 272x + 276 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^68.","solution":"cos(x) + 68x^67"}
+{"question":"If x = 2 and y = 3, find the value of (x^{34} + y^{34})/(xy).","solution":"16677181699666569/6 or approximately 2779530283277751.5"}
+{"question":"Find the derivative of f(x) = tan(x) + x^65.","solution":"sec^2(x) + 65x^64"}
+{"question":"If a die is rolled sixty-six times, what is the probability of getting at least one 1?","solution":"73786976294838206463/73786976294838206464 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 132x + 4761 = 0.","solution":"x=66"}
+{"question":"Find the derivative of f(x) = cos(x) + x^69.","solution":"-sin(x) + 69x^68"}
+{"question":"If x = 4 and y = 5, find the value of (x^{34} - y^{34})/(x - y).","solution":"-555991731349223/1 or -555991731349223"}
+{"question":"Find the derivative of f(x) = ln(x) + x^69.","solution":"1/x + 69x^68"}
+{"question":"If a coin is flipped sixty-eight times, what is the probability of getting exactly sixty-seven heads?","solution":"68/295147905179352825856 or approximately 2.304e-19"}
+{"question":"Solve the equation 69x^2 - 276x + 285 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^69.","solution":"cos(x) + 69x^68"}
+{"question":"If x = 3 and y = 4, find the value of (x^{34} - y^{34})/(x - y).","solution":"-16677181699666569/1 or -16677181699666569"}
+{"question":"Find the derivative of f(x) = tan(x) + x^66.","solution":"sec^2(x) + 66x^65"}
+{"question":"If a die is rolled sixty-seven times, what is the probability of getting at least one 2?","solution":"147573952589676412927/147573952589676412928 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 134x + 4900 = 0.","solution":"x=67"}
+{"question":"Find the derivative of f(x) = cos(x) + x^70.","solution":"-sin(x) + 70x^69"}
+{"question":"If x = 5 and y = 6, find the value of (x^{34} + y^{34})/(xy).","solution":"582076609134674072265625/30 or approximately 19402553637822469075520.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^70.","solution":"1/x + 70x^69"}
+{"question":"If a coin is flipped sixty-nine times, what is the probability of getting exactly sixty-eight heads?","solution":"69/590295810358705651712 or approximately 1.169e-19"}
+{"question":"Solve the equation 70x^2 - 280x + 294 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^70.","solution":"cos(x) + 70x^69"}
+{"question":"If x = 2 and y = 3, find the value of (x^{35} + y^{35})/(xy).","solution":"2388787293567445/6 or approximately 3981312155914075.8333333333333333"}
+{"question":"Find the derivative of f(x) = tan(x) + x^67.","solution":"sec^2(x) + 67x^66"}
+{"question":"If a die is rolled sixty-eight times, what is the probability of getting at least one 3?","solution":"295147905179352825855/295147905179352825856 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 136x + 5041 = 0.","solution":"x=68"}
+{"question":"Find the derivative of f(x) = cos(x) + x^71.","solution":"-sin(x) + 71x^70"}
+{"question":"If x = 4 and y = 5, find the value of (x^{35} - y^{35})/(x - y).","solution":"-16677181699666569/1 or -16677181699666569"}
+{"question":"Find the derivative of f(x) = ln(x) + x^71.","solution":"1/x + 71x^70"}
+{"question":"If a coin is flipped seventy times, what is the probability of getting exactly sixty-nine heads?","solution":"70/1180591620717411303424 or approximately 5.932e-20"}
+{"question":"Solve the equation 71x^2 - 284x + 303 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^71.","solution":"cos(x) + 71x^70"}
+{"question":"If x = 3 and y = 4, find the value of (x^{35} - y^{35})/(x - y).","solution":"-2388787293567445/1 or -2388787293567445"}
+{"question":"Find the derivative of f(x) = tan(x) + x^68.","solution":"sec^2(x) + 68x^67"}
+{"question":"If a die is rolled sixty-nine times, what is the probability of getting at least one 4?","solution":"590295810358705651711/590295810358705651712 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 138x + 5184 = 0.","solution":"x=69"}
+{"question":"Find the derivative of f(x) = cos(x) + x^72.","solution":"-sin(x) + 72x^71"}
+{"question":"If x = 5 and y = 6, find the value of (x^{35} + y^{35})/(xy).","solution":"2910383045673370361328125/30 or approximately 97012768189112012044375.0"}
+{"question":"Find the derivative of f(x) = ln(x) + x^72.","solution":"1/x + 72x^71"}
+{"question":"If a coin is flipped seventy-one times, what is the probability of getting exactly seventy heads?","solution":"71/2361183241434822606848 or approximately 3.007e-20"}
+{"question":"Solve the equation 72x^2 - 288x + 312 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^72.","solution":"cos(x) + 72x^71"}
+{"question":"If x = 2 and y = 3, find the value of (x^{36} + y^{36})/(xy).","solution":"8100000000000000/6 or approximately 1350000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^69.","solution":"sec^2(x) + 69x^68"}
+{"question":"If a die is rolled seventy times, what is the probability of getting at least one 5?","solution":"1180591620717411303423/1180591620717411303424 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 140x + 5329 = 0.","solution":"x=70"}
+{"question":"Find the derivative of f(x) = cos(x) + x^73.","solution":"-sin(x) + 73x^72"}
+{"question":"If x = 4 and y = 5, find the value of (x^{36} - y^{36})/(x - y).","solution":"-2388787293567445/1 or -2388787293567445"}
+{"question":"Find the derivative of f(x) = ln(x) + x^73.","solution":"1/x + 73x^72"}
+{"question":"If a coin is flipped seventy-two times, what is the probability of getting exactly seventy-one heads?","solution":"72/4722366482869645213696 or approximately 1.525e-20"}
+{"question":"Solve the equation 73x^2 - 292x + 321 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^73.","solution":"cos(x) + 73x^72"}
+{"question":"If x = 3 and y = 4, find the value of (x^{36} - y^{36})/(x - y).","solution":"-8100000000000000/1 or -8100000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^70.","solution":"sec^2(x) + 70x^69"}
+{"question":"If a die is rolled seventy-one times, what is the probability of getting at least one 6?","solution":"2361183241434822606847/2361183241434822606848 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 142x + 5476 = 0.","solution":"x=71"}
+{"question":"Find the derivative of f(x) = cos(x) + x^74.","solution":"-sin(x) + 74x^73"}
+{"question":"If x = 5 and y = 6, find the value of (x^{36} + y^{36})/(xy).","solution":"14551915228366851806640625/30 or approximately 485063840945561726887500.0"}
+{"question":"Find the derivative of f(x) = ln(x) + x^74.","solution":"1/x + 74x^73"}
+{"question":"If a coin is flipped seventy-three times, what is the probability of getting exactly seventy-two heads?","solution":"73/9444732965739290427392 or approximately 7.733e-21"}
+{"question":"Solve the equation 74x^2 - 296x + 330 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^74.","solution":"cos(x) + 74x^73"}
+{"question":"If x = 2 and y = 3, find the value of (x^{37} + y^{37})/(xy).","solution":"24300000000000000/6 or approximately 4050000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^71.","solution":"sec^2(x) + 71x^70"}
+{"question":"If a die is rolled seventy-two times, what is the probability of getting at least one 1?","solution":"4722366482869645213695/4722366482869645213696 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 144x + 5625 = 0.","solution":"x=72"}
+{"question":"Find the derivative of f(x) = cos(x) + x^75.","solution":"-sin(x) + 75x^74"}
+{"question":"If x = 4 and y = 5, find the value of (x^{37} - y^{37})/(x - y).","solution":"-8100000000000000/1 or -8100000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^75.","solution":"1/x + 75x^74"}
+{"question":"If a coin is flipped seventy-four times, what is the probability of getting exactly seventy-three heads?","solution":"74/18889465931478580854784 or approximately 3.919e-21"}
+{"question":"Solve the equation 75x^2 - 300x + 339 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^75.","solution":"cos(x) + 75x^74"}
+{"question":"If x = 3 and y = 4, find the value of (x^{37} - y^{37})/(x - y).","solution":"-24300000000000000/1 or -24300000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^72.","solution":"sec^2(x) + 72x^71"}
+{"question":"If a die is rolled seventy-three times, what is the probability of getting at least one 2?","solution":"9444732965739290427391/9444732965739290427392 or approximately 0.9999999999999999999"}
+{"question":"Solve the equation x^2 - 146x + 5776 = 0.","solution":"x=73"}
+{"question":"Find the derivative of f(x) = cos(x) + x^76.","solution":"-sin(x) + 76x^75"}
+{"question":"If x = 5 and y = 6, find the value of (x^{37} + y^{37})/(xy).","solution":"72759576141834259033203125/30 or approximately 2425319204727808634444375.0"}
+{"question":"Find the derivative of f(x) = ln(x) + x^76.","solution":"1/x + 76x^75"}
+{"question":"If a coin is flipped seventy-five times, what is the probability of getting exactly seventy-four heads?","solution":"75/37778931862957161709568 or approximately 1.985e-21"}
+{"question":"Solve the equation 76x^2 - 304x + 348 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^76.","solution":"cos(x) + 76x^75"}
+{"question":"If x = 2 and y = 3, find the value of (x^{38} + y^{38})/(xy).","solution":"72900000000000000/6 or approximately 12150000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^73.","solution":"sec^2(x) + 73x^72"}
+{"question":"If a die is rolled seventy-four times, what is the probability of getting at least one 3?","solution":"18889465931478580854783/18889465931478580854784 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 148x + 5929 = 0.","solution":"x=74"}
+{"question":"Find the derivative of f(x) = cos(x) + x^77.","solution":"-sin(x) + 77x^76"}
+{"question":"If x = 4 and y = 5, find the value of (x^{38} - y^{38})/(x - y).","solution":"-24300000000000000/1 or -24300000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^77.","solution":"1/x + 77x^76"}
+{"question":"If a coin is flipped seventy-six times, what is the probability of getting exactly seventy-five heads?","solution":"76/75557863725914323419136 or approximately 1.005e-21"}
+{"question":"Solve the equation 77x^2 - 308x + 357 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^77.","solution":"cos(x) + 77x^76"}
+{"question":"If x = 3 and y = 4, find the value of (x^{38} - y^{38})/(x - y).","solution":"-72900000000000000/1 or -72900000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^74.","solution":"sec^2(x) + 74x^73"}
+{"question":"If a die is rolled seventy-five times, what is the probability of getting at least one 4?","solution":"37778931862957161709567/37778931862957161709568 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 150x + 6084 = 0.","solution":"x=75"}
+{"question":"Find the derivative of f(x) = cos(x) + x^78.","solution":"-sin(x) + 78x^77"}
+{"question":"If x = 5 and y = 6, find the value of (x^{38} + y^{38})/(xy).","solution":"363797880709171295166015625/30 or approximately 12126596023639043172200520.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^78.","solution":"1/x + 78x^77"}
+{"question":"If a coin is flipped seventy-seven times, what is the probability of getting exactly seventy-six heads?","solution":"77/151115727451828646838272 or approximately 5.098e-22"}
+{"question":"Solve the equation 78x^2 - 312x + 366 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^78.","solution":"cos(x) + 78x^77"}
+{"question":"If x = 2 and y = 3, find the value of (x^{39} + y^{39})/(xy).","solution":"218700000000000000/6 or approximately 36450000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^75.","solution":"sec^2(x) + 75x^74"}
+{"question":"If a die is rolled seventy-six times, what is the probability of getting at least one 5?","solution":"75557863725914323419135/75557863725914323419136 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 152x + 6241 = 0.","solution":"x=76"}
+{"question":"Find the derivative of f(x) = cos(x) + x^79.","solution":"-sin(x) + 79x^78"}
+{"question":"If x = 4 and y = 5, find the value of (x^{39} - y^{39})/(x - y).","solution":"-72900000000000000/1 or -72900000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^79.","solution":"1/x + 79x^78"}
+{"question":"If a coin is flipped seventy-eight times, what is the probability of getting exactly seventy-seven heads?","solution":"78/302231454903657293676544 or approximately 2.579e-22"}
+{"question":"Solve the equation 79x^2 - 316x + 375 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^79.","solution":"cos(x) + 79x^78"}
+{"question":"If x = 3 and y = 4, find the value of (x^{39} - y^{39})/(x - y).","solution":"-218700000000000000/1 or -218700000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^76.","solution":"sec^2(x) + 76x^75"}
+{"question":"If a die is rolled seventy-seven times, what is the probability of getting at least one 6?","solution":"151115727451828646838271/151115727451828646838272 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 154x + 6400 = 0.","solution":"x=77"}
+{"question":"Find the derivative of f(x) = cos(x) + x^80.","solution":"-sin(x) + 80x^79"}
+{"question":"If x = 5 and y = 6, find the value of (x^{39} + y^{39})/(xy).","solution":"1818989403545856475830078125/30 or approximately 60632980118195215861002070.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^80.","solution":"1/x + 80x^79"}
+{"question":"If a coin is flipped seventy-nine times, what is the probability of getting exactly seventy-eight heads?","solution":"79/604462909807314587353088 or approximately 1.306e-22"}
+{"question":"Solve the equation 80x^2 - 320x + 384 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^80.","solution":"cos(x) + 80x^79"}
+{"question":"If x = 2 and y = 3, find the value of (x^{40} + y^{40})/(xy).","solution":"656100000000000000/6 or approximately 109350000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^77.","solution":"sec^2(x) + 77x^76"}
+{"question":"If a die is rolled seventy-eight times, what is the probability of getting at least one 1?","solution":"302231454903657293676543/302231454903657293676544 or approximately 0.999999999"}
+{"question":"Solve the equation x^2 - 156x + 6656 = 0.","solution":"x=78"}
+{"question":"Find the derivative of f(x) = cos(x) + x^81.","solution":"-sin(x) + 81x^80"}
+{"question":"If x = 4 and y = 5, find the value of (x^{40} - y^{40})/(x - y).","solution":"-21870000000000000/1 or -21870000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^81.","solution":"1/x + 81x^80"}
+{"question":"If a coin is flipped eighty times, what is the probability of getting exactly seventy-nine heads?","solution":"80/1208925819614629174706176 or approximately 6.613e-23"}
+{"question":"Solve the equation 81x^2 - 324x + 393 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^81.","solution":"cos(x) + 81x^80"}
+{"question":"If x = 3 and y = 4, find the value of (x^{40} - y^{40})/(x - y).","solution":"-656100000000000000/1 or -656100000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^78.","solution":"sec^2(x) + 78x^77"}
+{"question":"If a die is rolled seventy-nine times, what is the probability of getting at least one 2?","solution":"604462909807314587353087/604462909807314587353088 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 158x + 6724 = 0.","solution":"x=79"}
+{"question":"Find the derivative of f(x) = cos(x) + x^82.","solution":"-sin(x) + 82x^81"}
+{"question":"If x = 5 and y = 6, find the value of (x^{40} + y^{40})/(xy).","solution":"9094947017729282379150390625/30 or approximately 303164900590976079305013020.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^82.","solution":"1/x + 82x^81"}
+{"question":"If a coin is flipped eighty-one times, what is the probability of getting exactly eighty heads?","solution":"81/2417851639229258349412352 or approximately 3.351e-23"}
+{"question":"Solve the equation 82x^2 - 328x + 402 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^82.","solution":"cos(x) + 82x^81"}
+{"question":"If x = 2 and y = 3, find the value of (x^{41} + y^{41})/(xy).","solution":"1968300000000000000/6 or approximately 328050000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^79.","solution":"sec^2(x) + 79x^78"}
+{"question":"If a die is rolled eighty times, what is the probability of getting at least one 3?","solution":"1208925819614629174706175/1208925819614629174706176 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 160x + 6889 = 0.","solution":"x=80"}
+{"question":"Find the derivative of f(x) = cos(x) + x^83.","solution":"-sin(x) + 83x^82"}
+{"question":"If x = 4 and y = 5, find the value of (x^{41} - y^{41})/(x - y).","solution":"-656100000000000000/1 or -656100000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^83.","solution":"1/x + 83x^82"}
+{"question":"If a coin is flipped eighty-two times, what is the probability of getting exactly eighty-one heads?","solution":"82/4835703278458516698824704 or approximately 1.696e-23"}
+{"question":"Solve the equation 83x^2 - 332x + 411 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^83.","solution":"cos(x) + 83x^82"}
+{"question":"If x = 3 and y = 4, find the value of (x^{41} - y^{41})/(x - y).","solution":"-1968300000000000000/1 or -1968300000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^80.","solution":"sec^2(x) + 80x^79"}
+{"question":"If a die is rolled eighty-one times, what is the probability of getting at least one 4?","solution":"2417851639229258349412351/2417851639229258349412352 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 162x + 7056 = 0.","solution":"x=81"}
+{"question":"Find the derivative of f(x) = cos(x) + x^84.","solution":"-sin(x) + 84x^83"}
+{"question":"If x = 5 and y = 6, find the value of (x^{41} + y^{41})/(xy).","solution":"45474735088646411895751953125/30 or approximately 1515824502954880396525065104.1667"}
+{"question":"Find the derivative of f(x) = ln(x) + x^84.","solution":"1/x + 84x^83"}
+{"question":"If a coin is flipped eighty-three times, what is the probability of getting exactly eighty-two heads?","solution":"83/9671406556917033397649408 or approximately 8.583e-24"}
+{"question":"Solve the equation 84x^2 - 336x + 420 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^84.","solution":"cos(x) + 84x^83"}
+{"question":"If x = 2 and y = 3, find the value of (x^{42} + y^{42})/(xy).","solution":"5904900000000000000/6 or approximately 984150000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^81.","solution":"sec^2(x) + 81x^80"}
+{"question":"If a die is rolled eighty-two times, what is the probability of getting at least one 5?","solution":"4835703278458516698824703/4835703278458516698824704 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 164x + 7225 = 0.","solution":"x=82"}
+{"question":"Find the derivative of f(x) = cos(x) + x^85.","solution":"-sin(x) + 85x^84"}
+{"question":"If x = 4 and y = 5, find the value of (x^{42} - y^{42})/(x - y).","solution":"-1968300000000000000/1 or -1968300000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^85.","solution":"1/x + 85x^84"}
+{"question":"If a coin is flipped eighty-four times, what is the probability of getting exactly eighty-three heads?","solution":"84/19342813113834066795298816 or approximately 4.344e-24"}
+{"question":"Solve the equation 85x^2 - 340x + 429 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^85.","solution":"cos(x) + 85x^84"}
+{"question":"If x = 3 and y = 4, find the value of (x^{42} - y^{42})/(x - y).","solution":"-5904900000000000000/1 or -5904900000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^82.","solution":"sec^2(x) + 82x^81"}
+{"question":"If a die is rolled eighty-three times, what is the probability of getting at least one 6?","solution":"9671406556917033397649407/9671406556917033397649408 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 166x + 7396 = 0.","solution":"x=83"}
+{"question":"Find the derivative of f(x) = cos(x) + x^86.","solution":"-sin(x) + 86x^85"}
+{"question":"If x = 5 and y = 6, find the value of (x^{42} + y^{42})/(xy).","solution":"227373675443232059478759765625/30 or approximately 7579122514774401982625325520.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^86.","solution":"1/x + 86x^85"}
+{"question":"If a coin is flipped eighty-five times, what is the probability of getting exactly eighty-four heads?","solution":"85/38685626227668133590597632 or approximately 2.196e-24"}
+{"question":"Solve the equation 86x^2 - 344x + 438 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^86.","solution":"cos(x) + 86x^85"}
+{"question":"If x = 2 and y = 3, find the value of (x^{43} + y^{43})/(xy).","solution":"17714700000000000000/6 or approximately 2952450000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^83.","solution":"sec^2(x) + 83x^82"}
+{"question":"If a die is rolled eighty-four times, what is the probability of getting at least one 1?","solution":"19342813113834066795298815/19342813113834066795298816 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 168x + 7569 = 0.","solution":"x=84"}
+{"question":"Find the derivative of f(x) = cos(x) + x^87.","solution":"-sin(x) + 87x^86"}
+{"question":"If x = 4 and y = 5, find the value of (x^{43} - y^{43})/(x - y).","solution":"-5904900000000000000/1 or -5904900000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^87.","solution":"1/x + 87x^86"}
+{"question":"If a coin is flipped eighty-six times, what is the probability of getting exactly eighty-five heads?","solution":"86/77271252455336267181195264 or approximately 1.112e-24"}
+{"question":"Solve the equation 87x^2 - 348x + 447 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^87.","solution":"cos(x) + 87x^86"}
+{"question":"If x = 3 and y = 4, find the value of (x^{43} - y^{43})/(x - y).","solution":"-17714700000000000000/1 or -17714700000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^84.","solution":"sec^2(x) + 84x^83"}
+{"question":"If a die is rolled eighty-five times, what is the probability of getting at least one 2?","solution":"38685626227668133590597631/38685626227668133590597632 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 170x + 7744 = 0.","solution":"x=85"}
+{"question":"Find the derivative of f(x) = cos(x) + x^88.","solution":"-sin(x) + 88x^87"}
+{"question":"If x = 5 and y = 6, find the value of (x^{43} + y^{43})/(xy).","solution":"1136868377216160297393798828125/30 or approximately 37895612573872009913126627434.1667"}
+{"question":"Find the derivative of f(x) = ln(x) + x^88.","solution":"1/x + 88x^87"}
+{"question":"If a coin is flipped eighty-seven times, what is the probability of getting exactly eighty-six heads?","solution":"87/154550504910672534362390528512 or approximately 5.629e-25"}
+{"question":"Solve the equation 88x^2 - 352x + 456 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^88.","solution":"cos(x) + 88x^87"}
+{"question":"If x = 2 and y = 3, find the value of (x^{44} + y^{44})/(xy).","solution":"53144100000000000000/6 or approximately 8857350000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^85.","solution":"sec^2(x) + 85x^84"}
+{"question":"If a die is rolled eighty-six times, what is the probability of getting at least one 3?","solution":"77271252455336267181195263/77271252455336267181195264 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 172x + 7921 = 0.","solution":"x=86"}
+{"question":"Find the derivative of f(x) = cos(x) + x^89.","solution":"-sin(x) + 89x^88"}
+{"question":"If x = 4 and y = 5, find the value of (x^{44} - y^{44})/(x - y).","solution":"-17714700000000000000/1 or -17714700000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^89.","solution":"1/x + 89x^88"}
+{"question":"If a coin is flipped eighty-eight times, what is the probability of getting exactly eighty-seven heads?","solution":"88/3094850098213450687247810561024 or approximately 2.844e-25"}
+{"question":"Solve the equation 89x^2 - 356x + 465 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^89.","solution":"cos(x) + 89x^88"}
+{"question":"If x = 3 and y = 4, find the value of (x^{44} - y^{44})/(x - y).","solution":"-53144100000000000000/1 or -53144100000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^86.","solution":"sec^2(x) + 86x^85"}
+{"question":"If a die is rolled eighty-seven times, what is the probability of getting at least one 4?","solution":"154550504910672534362390528511/154550504910672534362390528512 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 174x + 8100 = 0.","solution":"x=87"}
+{"question":"Find the derivative of f(x) = cos(x) + x^90.","solution":"-sin(x) + 90x^89"}
+{"question":"If x = 5 and y = 6, find the value of (x^{44} + y^{44})/(xy).","solution":"5684341886080801486968994140625/30 or approximately 189478062869360049565633104687.5"}
+{"question":"Find the derivative of f(x) = ln(x) + x^90.","solution":"1/x + 90x^89"}
+{"question":"If a coin is flipped eighty-nine times, what is the probability of getting exactly eighty-eight heads?","solution":"89/6184752901634901374495621122048 or approximately 1.438e-25"}
+{"question":"Solve the equation 90x^2 - 360x + 474 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^90.","solution":"cos(x) + 90x^89"}
+{"question":"If x = 2 and y = 3, find the value of (x^{45} + y^{45})/(xy).","solution":"159432300000000000000/6 or approximately 26572050000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^87.","solution":"sec^2(x) + 87x^86"}
+{"question":"If a die is rolled eighty-eight times, what is the probability of getting at least one 5?","solution":"3094850098213450687247810561023/3094850098213450687247810561024 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 176x + 8281 = 0.","solution":"x=88"}
+{"question":"Find the derivative of f(x) = cos(x) + x^91.","solution":"-sin(x) + 91x^90"}
+{"question":"If x = 4 and y = 5, find the value of (x^{45} - y^{45})/(x - y).","solution":"-53144100000000000000/1 or -53144100000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^91.","solution":"1/x + 91x^90"}
+{"question":"If a coin is flipped ninety times, what is the probability of getting exactly eighty-nine heads?","solution":"90/6184752901634901374495621122048 or approximately 1.455e-26"}
+{"question":"Solve the equation 91x^2 - 364x + 483 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^91.","solution":"cos(x) + 91x^90"}
+{"question":"If x = 3 and y = 4, find the value of (x^{45} - y^{45})/(x - y).","solution":"-159432300000000000000/1 or -159432300000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^88.","solution":"sec^2(x) + 88x^87"}
+{"question":"If a die is rolled eighty-nine times, what is the probability of getting at least one 6?","solution":"6184752901634901374495621122047/6184752901634901374495621122048 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 178x + 8464 = 0.","solution":"x=89"}
+{"question":"Find the derivative of f(x) = cos(x) + x^92.","solution":"-sin(x) + 92x^91"}
+{"question":"If x = 5 and y = 6, find the value of (x^{45} + y^{45})/(xy).","solution":"28421709430404007434844970703125/30 or approximately 947390314346800247827832357770.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^92.","solution":"1/x + 92x^91"}
+{"question":"If a coin is flipped ninety-one times, what is the probability of getting exactly ninety heads?","solution":"91/12369505803269802748991242244096 or approximately 7.356e-27"}
+{"question":"Solve the equation 92x^2 - 368x + 492 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^92.","solution":"cos(x) + 92x^91"}
+{"question":"If x = 2 and y = 3, find the value of (x^{46} + y^{46})/(xy).","solution":"478296900000000000000/6 or approximately 79716150000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^89.","solution":"sec^2(x) + 89x^88"}
+{"question":"If a die is rolled ninety times, what is the probability of getting at least one 1?","solution":"6184752901634901374495621122047/6184752901634901374495621122048 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 180x + 8649 = 0.","solution":"x=90"}
+{"question":"Find the derivative of f(x) = cos(x) + x^93.","solution":"-sin(x) + 93x^92"}
+{"question":"If x = 4 and y = 5, find the value of (x^{46} - y^{46})/(x - y).","solution":"-159432300000000000000/1 or -159432300000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^93.","solution":"1/x + 93x^92"}
+{"question":"If a coin is flipped ninety-two times, what is the probability of getting exactly ninety-one heads?","solution":"92/12369505803269802748991242244096 or approximately 7.437e-27"}
+{"question":"Solve the equation 93x^2 - 372x + 501 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^93.","solution":"cos(x) + 93x^92"}
+{"question":"If x = 3 and y = 4, find the value of (x^{46} - y^{46})/(x - y).","solution":"-478296900000000000000/1 or -478296900000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^90.","solution":"sec^2(x) + 90x^89"}
+{"question":"If a die is rolled ninety-one times, what is the probability of getting at least one 2?","solution":"12369505803269802748991242244095/12369505803269802748991242244096 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 182x + 8836 = 0.","solution":"x=91"}
+{"question":"Find the derivative of f(x) = cos(x) + x^94.","solution":"-sin(x) + 94x^93"}
+{"question":"If x = 5 and y = 6, find the value of (x^{46} + y^{46})/(xy).","solution":"142108547152020037174224853515625/30 or approximately 4736951571734001239140828450510.4167"}
+{"question":"Find the derivative of f(x) = ln(x) + x^94.","solution":"1/x + 94x^93"}
+{"question":"If a coin is flipped ninety-three times, what is the probability of getting exactly ninety-two heads?","solution":"93/24739011606539605497982484488192 or approximately 3.759e-28"}
+{"question":"Solve the equation 94x^2 - 376x + 510 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^94.","solution":"cos(x) + 94x^93"}
+{"question":"If x = 2 and y = 3, find the value of (x^{47} + y^{47})/(xy).","solution":"1434890700000000000000/6 or approximately 239148450000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^91.","solution":"sec^2(x) + 91x^90"}
+{"question":"If a die is rolled ninety-two times, what is the probability of getting at least one 3?","solution":"24739011606539605497982484488191/24739011606539605497982484488192 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 184x + 9025 = 0.","solution":"x=92"}
+{"question":"Find the derivative of f(x) = cos(x) + x^95.","solution":"-sin(x) + 95x^94"}
+{"question":"If x = 4 and y = 5, find the value of (x^{47} - y^{47})/(x - y).","solution":"-478296900000000000000/1 or -478296900000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^95.","solution":"1/x + 95x^94"}
+{"question":"If a coin is flipped ninety-four times, what is the probability of getting exactly ninety-three heads?","solution":"94/49478023213079210995964968976384 or approximately 1.898e-28"}
+{"question":"Solve the equation 95x^2 - 380x + 519 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^95.","solution":"cos(x) + 95x^94"}
+{"question":"If x = 3 and y = 4, find the value of (x^{47} - y^{47})/(x - y).","solution":"-1434890700000000000000/1 or -1434890700000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^92.","solution":"sec^2(x) + 92x^91"}
+{"question":"If a die is rolled ninety-three times, what is the probability of getting at least one 4?","solution":"49478023213079210995964968976383/49478023213079210995964968976384 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 186x + 9216 = 0.","solution":"x=93"}
+{"question":"Find the derivative of f(x) = cos(x) + x^96.","solution":"-sin(x) + 96x^95"}
+{"question":"If x = 5 and y = 6, find the value of (x^{47} + y^{47})/(xy).","solution":"710542735760100185871124267578125/30 or approximately 23684757858670006195704142252604.1667"}
+{"question":"Find the derivative of f(x) = ln(x) + x^96.","solution":"1/x + 96x^95"}
+{"question":"If a coin is flipped ninety-five times, what is the probability of getting exactly ninety-four heads?","solution":"95/98956046426158421991929937952768 or approximately 9.601e-29"}
+{"question":"Solve the equation 96x^2 - 384x + 528 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^96.","solution":"cos(x) + 96x^95"}
+{"question":"If x = 2 and y = 3, find the value of (x^{48} + y^{48})/(xy).","solution":"4304672100000000000000/6 or approximately 717445350000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^93.","solution":"sec^2(x) + 93x^92"}
+{"question":"If a die is rolled ninety-four times, what is the probability of getting at least one 5?","solution":"98956046426158421991929937952767/98956046426158421991929937952768 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 188x + 9409 = 0.","solution":"x=94"}
+{"question":"Find the derivative of f(x) = cos(x) + x^97.","solution":"-sin(x) + 97x^96"}
+{"question":"If x = 4 and y =   5, find the value of (x^{48} - y^{48})/(x - y).","solution":"-1434890700000000000000/1 or -1434890700000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^97.","solution":"1/x + 97x^96"}
+{"question":"If a coin is flipped ninety-six times, what is the probability of getting exactly ninety-five heads?","solution":"96/197912092852316843983859875905536 or approximately 4.851e-29"}
+{"question":"Solve the equation 97x^2 - 388x + 537 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^97.","solution":"cos(x) + 97x^96"}
+{"question":"If x = 3 and y = 4, find the value of (x^{48} - y^{48})/(x - y).","solution":"-4304672100000000000000/1 or -4304672100000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^94.","solution":"sec^2(x) + 94x^93"}
+{"question":"If a die is rolled ninety-five times, what is the probability of getting at least one 6?","solution":"197912092852316843983859875905535/197912092852316843983859875905536 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 190x + 9604 = 0.","solution":"x=95"}
+{"question":"Find the derivative of f(x) = cos(x) + x^98.","solution":"-sin(x) + 98x^97"}
+{"question":"If x = 5 and y = 6, find the value of (x^{48} + y^{48})/(xy).","solution":"3552713678800500929355621337890625/30 or approximately 118423789293350030978520711263020.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^98.","solution":"1/x + 98x^97"}
+{"question":"If a coin is flipped ninety-seven times, what is the probability of getting exactly ninety-six heads?","solution":"97/395824185704633687967719751811072 or approximately 2.451e-29"}
+{"question":"Solve the equation 98x^2 - 392x + 546 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^98.","solution":"cos(x) + 98x^97"}
+{"question":"If x = 2 and y = 3, find the value of (x^{49} + y^{49})/(xy).","solution":"12914016300000000000000/6 or approximately 2152336050000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^95.","solution":"sec^2(x) + 95x^94"}
+{"question":"If a die is rolled ninety-six times, what is the probability of getting at least one 1?","solution":"395824185704633687967719751811071/395824185704633687967719751811072 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 192x + 9801 = 0.","solution":"x=96"}
+{"question":"Find the derivative of f(x) = cos(x) + x^99.","solution":"-sin(x) + 99x^98"}
+{"question":"If x = 4 and y = 5, find the value of (x^{49} - y^{49})/(x - y).","solution":"-4304672100000000000000/1 or -4304672100000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^99.","solution":"1/x + 99x^98"}
+{"question":"If a coin is flipped ninety-eight times, what is the probability of getting exactly ninety-seven heads?","solution":"98/791648371409267375935439503622144 or approximately 1.238e-30"}
+{"question":"Solve the equation 99x^2 - 396x + 555 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^99.","solution":"cos(x) + 99x^98"}
+{"question":"If x = 3 and y = 4, find the value of (x^{49} - y^{49})/(x - y).","solution":"-12914016300000000000000/1 or -12914016300000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^96.","solution":"sec^2(x) + 96x^95"}
+{"question":"If a die is rolled ninety-seven times, what is the probability of getting at least one 2?","solution":"791648371409267375935439503622143/791648371409267375935439503622144 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 194x + 10000 = 0.","solution":"x=97"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{100}.","solution":"-sin(x) + 100x^{99}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{49} + y^{49})/(xy).","solution":"17763568394002504646778106689453125/30 or approximately 592118946466750154892603556315770.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{100}.","solution":"1/x + 100x^{99}"}
+{"question":"If a coin is flipped ninety-nine times, what is the probability of getting exactly ninety-eight heads?","solution":"99/1583296742818534751870879007244288 or approximately 6.251e-31"}
+{"question":"Solve the equation 100x^2 - 400x + 564 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{100}.","solution":"cos(x) + 100x^{99}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{50} + y^{50})/(xy).","solution":"38742048900000000000000/6 or approximately 6457008150000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{97}.","solution":"sec^2(x) + 97x^{96}"}
+{"question":"If a die is rolled ninety-eight times, what is the probability of getting at least one 3?","solution":"1583296742818534751870879007244287/1583296742818534751870879007244288 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 196x + 10201 = 0.","solution":"x=98"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{101}.","solution":"-sin(x) + 101x^{100}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{50} - y^{50})/(x - y).","solution":"-12914016300000000000000/1 or -12914016300000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{101}.","solution":"1/x + 101x^{100}"}
+{"question":"If a coin is flipped one hundred times, what is the probability of getting exactly ninety-nine heads?","solution":"100/3166593485637069503741758014488576 or approximately 3.158e-32"}
+{"question":"Solve the equation 101x^2 - 404x + 573 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{101}.","solution":"cos(x) + 101x^{100}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{50} - y^{50})/(x - y).","solution":"-38742048900000000000000/1 or -38742048900000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{98}.","solution":"sec^2(x) + 98x^{97}"}
+{"question":"If a die is rolled ninety-nine times, what is the probability of getting at least one 4?","solution":"3166593485637069503741758014488575/3166593485637069503741758014488576 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 198x + 10404 = 0.","solution":"x=99"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{102}.","solution":"-sin(x) + 102x^{101}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{50} + y^{50})/(xy).","solution":"88817841970012523233890533447265625/30 or approximately 2960594732333750774463017781575520.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{102}.","solution":"1/x + 102x^{101}"}
+{"question":"If a coin is flipped one hundred and one times, what is the probability of getting exactly one hundred heads?","solution":"101/6333186971274139007483516028977152 or approximately 1.594e-32"}
+{"question":"Solve the equation 102x^2 - 408x + 582 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{102}.","solution":"cos(x) + 102x^{101}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{51} + y^{51})/(xy).","solution":"116226146700000000000000/6 or approximately 19371024450000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{99}.","solution":"sec^2(x) + 99x^{98}"}
+{"question":"If a die is rolled one hundred times, what is the probability of getting at least one 5?","solution":"6333186971274139007483516028977151/6333186971274139007483516028977152 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 200x + 10609 = 0.","solution":"x=100"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{103}.","solution":"-sin(x) + 103x^{102}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{51} - y^{51})/(x - y).","solution":"-116226146700000000000000/1 or -116226146700000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{103}.","solution":"1/x + 103x^{102}"}
+{"question":"If a coin is flipped one hundred and two times, what is the probability of getting exactly one hundred and one heads?","solution":"102/12666373942548278014967032057954304 or approximately 8.051e-33"}
+{"question":"Solve the equation 103x^2 - 412x + 591 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{103}.","solution":"cos(x) + 103x^{102}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{51} - y^{51})/(x - y).","solution":"-116226146700000000000000/1 or -116226146700000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{100}.","solution":"sec^2(x) + 100x^{99}"}
+{"question":"If a die is rolled one hundred and one times, what is the probability of getting at least one 6?","solution":"12666373942548278014967032057954303/12666373942548278014967032057954304 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 202x + 10816 = 0.","solution":"x=101"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{104}.","solution":"-sin(x) + 104x^{103}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{51} + y^{51})/(xy).","solution":"444089209850062616169452667236328125/30 or approximately 14802973661668753872315088907877604.1667"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{104}.","solution":"1/x + 104x^{103}"}
+{"question":"If a coin is flipped one hundred and three times, what is the probability of getting exactly one hundred and two heads?","solution":"103/25332747885096556029934064115908608 or approximately 4.068e-33"}
+{"question":"Solve the equation 104x^2 - 416x + 600 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{104}.","solution":"cos(x) + 104x^{103}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{52} + y^{52})/(xy).","solution":"348678440100000000000000/6 or approximately 58113073350000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{101}.","solution":"sec^2(x) + 101x^{100}"}
+{"question":"If a die is rolled one hundred and two times, what is the probability of getting at least one 1?","solution":"25332747885096556029934064115908607/25332747885096556029934064115908608 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 204x + 11025 = 0.","solution":"x=102"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{105}.","solution":"-sin(x) + 105x^{104}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{52} - y^{52})/(x - y).","solution":"-348678440100000000000000/1 or -348678440100000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{105}.","solution":"1/x + 105x^{104}"}
+{"question":"If a coin is flipped one hundred and four times, what is the probability of getting exactly one hundred and three heads?","solution":"104/50665495770193112059868128231817216 or approximately 2.054e-34"}
+{"question":"Solve the equation 105x^2 - 420x + 609 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{105}.","solution":"cos(x) + 105x^{104}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{52} - y^{52})/(x - y).","solution":"-348678440100000000000000/1 or -348678440100000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{102}.","solution":"sec^2(x) + 102x^{101}"}
+{"question":"If a die is rolled one hundred and three times, what is the probability of getting at least one 2?","solution":"50665495770193112059868128231817215/50665495770193112059868128231817216 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 206x + 11236 = 0.","solution":"x=103"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{106}.","solution":"-sin(x) + 106x^{105}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{52} + y^{52})/(xy).","solution":"2220446049250313080847263336181640625/30 or approximately 74014868308343769361575444539388020.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{106}.","solution":"1/x + 106x^{105}"}
+{"question":"If a coin is flipped one hundred and five times, what is the probability of getting exactly one hundred and four heads?","solution":"105/101331491540386224119736256463634432 or approximately 1.036e-34"}
+{"question":"Solve the equation 106x^2 - 424x + 618 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{106}.","solution":"cos(x) + 106x^{105}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{53} + y^{53})/(xy).","solution":"1046035320300000000000000/6 or approximately 174339220050000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{103}.","solution":"sec^2(x) + 103x^{102}"}
+{"question":"If a die is rolled one hundred and four times, what is the probability of getting at least one 3?","solution":"101331491540386224119736256463634431/101331491540386224119736256463634432 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 208x + 11449 = 0.","solution":"x=104"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{107}.","solution":"-sin(x) + 107x^{106}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{53} - y^{53})/(x - y).","solution":"-1046035320300000000000000/1 or -1046035320300000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{107}.","solution":"1/x + 107x^{106}"}
+{"question":"If a coin is flipped one hundred and six times, what is the probability of getting exactly one hundred and five heads?","solution":"106/202662983080772448239472512927268864 or approximately 5.227e-35"}
+{"question":"Solve the equation 107x^2 - 428x + 627 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{107}.","solution":"cos(x) + 107x^{106}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{53} - y^{53})/(x - y).","solution":"-1046035320300000000000000/1 or -1046035320300000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{104}.","solution":"sec^2(x) + 104x^{103}"}
+{"question":"If a die is rolled one hundred and five times, what is the probability of getting at least one 4?","solution":"202662983080772448239472512927268863/202662983080772448239472512927268864 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 210x + 11664 = 0.","solution":"x=105"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{108}.","solution":"-sin(x) + 108x^{107}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{53} + y^{53})/(xy).","solution":"11102230246251565404236316680908203125/30 or approximately 370074341541718846807877223696940.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{108}.","solution":"1/x + 108x^{107}"}
+{"question":"If a coin is flipped one hundred and seven times, what is the probability of getting exactly one hundred and six heads?","solution":"107/405325966161544896478945025854537728 or approximately 2.639e-35"}
+{"question":"Solve the equation 108x^2 - 432x + 636 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{108}.","solution":"cos(x) + 108x^{107}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{54} + y^{54})/(xy).","solution":"3138105960900000000000000/6 or approximately 523017660150000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{105}.","solution":"sec^2(x) + 105x^{104}"}
+{"question":"If a die is rolled one hundred and six times, what is the probability of getting at least one 5?","solution":"405325966161544896478945025854537727/405325966161544896478945025854537728 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 212x + 11881 = 0.","solution":"x=106"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{109}.","solution":"-sin(x) + 109x^{108}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{54} - y^{54})/(x - y).","solution":"-3138105960900000000000000/1 or -3138105960900000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{109}.","solution":"1/x + 109x^{108}"}
+{"question":"If a coin is flipped one hundred and eight times, what is the probability of getting exactly one hundred and seven heads?","solution":"108/810651932323089792957890051709075456 or approximately 1.333e-36"}
+{"question":"Solve the equation 109x^2 - 436x + 645 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{109}.","solution":"cos(x) + 109x^{108}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{54} - y^{54})/(x - y).","solution":"-3138105960900000000000000/1 or -3138105960900000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{106}.","solution":"sec^2(x) + 106x^{105}"}
+{"question":"If a die is rolled one hundred and seven times, what is the probability of getting at least one 6?","solution":"810651932323089792957890051709075455/810651932323089792957890051709075456 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 214x + 12100 = 0.","solution":"x=107"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{110}.","solution":"-sin(x) + 110x^{109}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{54} + y^{54})/(xy).","solution":"55511302462515827021181583404541015625/30 or approximately 1850376748750527567372719446814700.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{110}.","solution":"1/x + 110x^{109}"}
+{"question":"If a coin is flipped one hundred and nine times, what is the probability of getting exactly one hundred and eight heads?","solution":"109/1621303864646179585915780103418150912 or approximately 6.726e-37"}
+{"question":"Solve the equation 110x^2 - 440x + 654 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{110}.","solution":"cos(x) + 110x^{109}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{55} + y^{55})/(xy).","solution":"9414317882700000000000000/6 or approximately 1572386313783333333333333.3333"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{107}.","solution":"sec^2(x) + 107x^{106}"}
+{"question":"If a die is rolled one hundred and eight times, what is the probability of getting at least one 1?","solution":"1621303864646179585915780103418150911/1621303864646179585915780103418150912 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 216x + 12321 = 0.","solution":"x=108"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{111}.","solution":"-sin(x) + 111x^{110}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{55} - y^{55})/(x - y).","solution":"-9414317882700000000000000/1 or -9414317882700000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{111}.","solution":"1/x + 111x^{110}"}
+{"question":"If a coin is flipped one hundred and ten times, what is the probability of getting exactly one hundred and nine heads?","solution":"110/3242607729292359171831560206836301824 or approximately 3.395e-37"}
+{"question":"Solve the equation 111x^2 - 444x + 663 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{111}.","solution":"cos(x) + 111x^{110}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{55} - y^{55})/(x - y).","solution":"-9414317882700000000000000/1 or -9414317882700000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{108}.","solution":"sec^2(x) + 108x^{107}"}
+{"question":"If a die is rolled one hundred and nine times, what is the probability of getting at least one 2?","solution":"3242607729292359171831560206836301823/3242607729292359171831560206836301824 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 218x + 12544 = 0.","solution":"x=109"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{112}.","solution":"-sin(x) + 112x^{111}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{55} + y^{55})/(xy).","solution":"277556512312579135105907917022705078125/30 or approximately 9251883743752637836863597234090169.1667"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{112}.","solution":"1/x + 112x^{111}"}
+{"question":"If a coin is flipped one hundred and eleven times, what is the probability of getting exactly one hundred and ten heads?","solution":"111/6485215458584718343663120413672603648 or approximately 1.712e-38"}
+{"question":"Solve the equation 112x^2 - 448x + 672 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{112}.","solution":"cos(x) + 112x^{111}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{56} + y^{56})/(xy).","solution":"28242953648100000000000000/6 or approximately 4707158941350000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{109}.","solution":"sec^2(x) + 109x^{108}"}
+{"question":"If a die is rolled one hundred and ten times, what is the probability of getting at least one 3?","solution":"6485215458584718343663120413672603647/6485215458584718343663120413672603648 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 220x + 12769 = 0.","solution":"x=110"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{113}.","solution":"-sin(x) + 113x^{112}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{56} - y^{56})/(x - y).","solution":"-28242953648100000000000000/1 or -28242953648100000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{113}.","solution":"1/x + 113x^{112}"}
+{"question":"If a coin is flipped one hundred and twelve times, what is the probability of getting exactly one hundred and eleven heads?","solution":"112/12970430917169436687326240827345207296 or approximately 8.635e-39"}
+{"question":"Solve the equation 113x^2 - 452x + 681 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{113}.","solution":"cos(x) + 113x^{112}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{56} - y^{56})/(x - y).","solution":"-28242953648100000000000000/1 or -28242953648100000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{110}.","solution":"sec^2(x) + 110x^{109}"}
+{"question":"If a die is rolled one hundred and eleven times, what is the probability of getting at least one 4?","solution":"12970430917169436687326240827345207295/12970430917169436687326240827345207296 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 222x + 12996 = 0.","solution":"x=111"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{114}.","solution":"-sin(x) + 114x^{113}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{56} + y^{56})/(xy).","solution":"1387782561562895675529539585113525390625/30 or approximately 4625941871876318918431798617045084.1667"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{114}.","solution":"1/x + 114x^{113}"}
+{"question":"If a coin is flipped one hundred and thirteen times, what is the probability of getting exactly one hundred and twelve heads?","solution":"113/25940861834338873374652481654690414592 or approximately 4.354e-40"}
+{"question":"Solve the equation 114x^2 - 456x + 690 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{114}.","solution":"cos(x) + 114x^{113}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{57} + y^{57})/(xy).","solution":"84728860944300000000000000/6 or approximately 14121476824050000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{111}.","solution":"sec^2(x) + 111x^{110}"}
+{"question":"If a die is rolled one hundred and twelve times, what is the probability of getting at least one 5?","solution":"25940861834338873374652481654690414591/25940861834338873374652481654690414592 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 224x + 13225 = 0.","solution":"x=112"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{115}.","solution":"-sin(x) + 115x^{114}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{57} - y^{57})/(x - y).","solution":"-84728860944300000000000000/1 or -84728860944300000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{115}.","solution":"1/x + 115x^{114}"}
+{"question":"If a coin is flipped one hundred and fourteen times, what is the probability of getting exactly one hundred and thirteen heads?","solution":"114/51881723668677746749304963309380829184 or approximately 2.197e-41"}
+{"question":"Solve the equation 115x^2 - 460x + 699 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{115}.","solution":"cos(x) + 115x^{114}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{57} - y^{57})/(x - y).","solution":"-84728860944300000000000000/1 or -84728860944300000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{110}.","solution":"sec^2(x) + 110x^{109}"}
+{"question":"If a die is rolled one hundred and thirteen times, what is the probability of getting at least one 6?","solution":"51881723668677746749304963309380829183/51881723668677746749304963309380829184 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 226x + 13456 = 0.","solution":"x=113"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{116}.","solution":"-sin(x) + 116x^{115}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{57} + y^{57})/(xy).","solution":"6938912807814478377647697925567626953125/30 or approximately 231297093593815945921589930852254.1667"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{116}.","solution":"1/x + 116x^{115}"}
+{"question":"If a coin is flipped one hundred and fifteen times, what is the probability of getting exactly one hundred and fourteen heads?","solution":"115/103763447337355493498609926618761658368 or approximately 1.108e-42"}
+{"question":"Solve the equation 116x^2 - 464x + 708 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{116}.","solution":"cos(x) + 116x^{115}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{58} + y^{58})/(xy).","solution":"256572640002000000000000000/6 or approximately 42762106667000000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{112}.","solution":"sec^2(x) + 112x^{111}"}
+{"question":"If a die is rolled one hundred and fourteen times, what is the probability of getting at least one 1?","solution":"103763447337355493498609926618761658367/103763447337355493498609926618761658368 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 228x + 13689 = 0.","solution":"x=114"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{117}.","solution":"-sin(x) + 117x^{116}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{58} - y^{58})/(x - y).","solution":"-256572640002000000000000000/1 or -256572640002000000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{117}.","solution":"1/x + 117x^{116}"}
+{"question":"If a coin is flipped one hundred and sixteen times, what is the probability of getting exactly one hundred and fifteen heads?","solution":"116/207526894674710986997219853237523316736 or approximately 5.592e-44"}
+{"question":"Solve the equation 117x^2 - 468x + 717 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{117}.","solution":"cos(x) + 117x^{116}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{58} - y^{58})/(x - y).","solution":"-256572640002000000000000000/1 or -256572640002000000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{113}.","solution":"sec^2(x) + 113x^{112}"}
+{"question":"If a die is rolled one hundred and fifteen times, what is the probability of getting at least one 2?","solution":"207526894674710986997219853237523316735/207526894674710986997219853237523316736 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 230x + 13924 = 0.","solution":"x=115"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{118}.","solution":"-sin(x) + 118x^{117}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{58} + y^{58})/(xy).","solution":"34694564039072391888238489627880859375/30 or approximately 1156485467969079729607949654262695.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{118}.","solution":"1/x + 118x^{117}"}
+{"question":"If a coin is flipped one hundred and seventeen times, what is the probability of getting exactly one hundred and sixteen heads?","solution":"117/415053789349421973994439706475046633472 or approximately 2.819e-45"}
+{"question":"Solve the equation 118x^2 - 472x + 726 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{118}.","solution":"cos(x) + 118x^{117}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{59} + y^{59})/(xy).","solution":"771604938271000000000000000/6 or approximately 128600823045166666666666666.6667"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{114}.","solution":"sec^2(x) + 114x^{113}"}
+{"question":"If a die is rolled one hundred and sixteen times, what is the probability of getting at least one 3?","solution":"415053789349421973994439706475046633471/415053789349421973994439706475046633472 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 232x + 14161 = 0.","solution":"x=116"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{119}.","solution":"-sin(x) + 119x^{118}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{59} - y^{59})/(x - y).","solution":"-771604938271000000000000000/1 or -771604938271000000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{119}.","solution":"1/x + 119x^{118}"}
+{"question":"If a coin is flipped one hundred and eighteen times, what is the probability of getting exactly one hundred and seventeen heads?","solution":"118/830107578698843947988879412950093266944 or approximately 1.421e-46"}
+{"question":"Solve the equation 119x^2 - 476x + 735 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{119}.","solution":"cos(x) + 119x^{118}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{59} - y^{59})/(x - y).","solution":"-771604938271000000000000000/1 or -771604938271000000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{115}.","solution":"sec^2(x) + 115x^{114}"}
+{"question":"If a die is rolled one hundred and seventeen times, what is the probability of getting at least one 4?","solution":"830107578698843947988879412950093266943/830107578698843947988879412950093266944 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 234x + 14400 = 0.","solution":"x=117"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{120}.","solution":"-sin(x) + 120x^{119}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{59} + y^{59})/(xy).","solution":"173472820195361959441192448139404296875/30 or approximately 5782427339845398648039748271313476.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{120}.","solution":"1/x + 120x^{119}"}
+{"question":"If a coin is flipped one hundred and nineteen times, what is the probability of getting exactly one hundred and eighteen heads?","solution":"119/1660215157397687895977758825900186533888 or approximately 7.167e-48"}
+{"question":"Solve the equation 120x^2 - 480x + 744 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{120}.","solution":"cos(x) + 120x^{119}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{60} + y^{60})/(xy).","solution":"2266718599990000000000000000/6 or approximately 377786433331666666666666666.6667"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{116}.","solution":"sec^2(x) + 116x^{115}"}
+{"question":"If a die is rolled one hundred and eighteen times, what is the probability of getting at least one 5?","solution":"1660215157397687895977758825900186533887/1660215157397687895977758825900186533888 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 236x + 14641 = 0.","solution":"x=118"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{121}.","solution":"-sin(x) + 121x^{120}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{60} - y^{60})/(x - y).","solution":"-2266718599990000000000000000/1 or -2266718599990000000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{121}.","solution":"1/x + 121x^{120}"}
+{"question":"If a coin is flipped one hundred and twenty times, what is the probability of getting exactly one hundred and nineteen heads?","solution":"120/3320430314795375791955517651800373067776 or approximately 3.612e-49"}
+{"question":"Solve the equation 121x^2 - 484x + 753 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{121}.","solution":"cos(x) + 121x^{120}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{60} - y^{60})/(x - y).","solution":"-2266718599990000000000000000/1 or -2266718599990000000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{117}.","solution":"sec^2(x) + 117x^{116}"}
+{"question":"If a die is rolled one hundred and nineteen times, what is the probability of getting at least one 6?","solution":"3320430314795375791955517651800373067775/3320430314795375791955517651800373067776 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 238x + 14884 = 0.","solution":"x=119"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{122}.","solution":"-sin(x) + 122x^{121}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{60} + y^{60})/(xy).","solution":"86736410097680979720596224069697265625/30 or approximately 2891213669922699324019874135656575.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{122}.","solution":"1/x + 122x^{121}"}
+{"question":"If a coin is flipped one hundred and twenty-one times, what is the probability of getting exactly one hundred and twenty heads?","solution":"121/6640860629590751583911035303600746135552 or approximately 1.822e-50"}
+{"question":"Solve the equation 122x^2 - 488x + 762 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{122}.","solution":"cos(x) + 122x^{121}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{61} + y^{61})/(xy).","solution":"61222003200010000000000000000/6 or approximately 10203667200001666666666666666.6667"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{118}.","solution":"sec^2(x) + 118x^{117}"}
+{"question":"If a die is rolled one hundred and twenty times, what is the probability of getting at least one 1?","solution":"6640860629590751583911035303600746135551/6640860629590751583911035303600746135552 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 240x + 15129 = 0.","solution":"x=120"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{123}.","solution":"-sin(x) + 123x^{122}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{61} - y^{61})/(x - y).","solution":"-61222003200010000000000000000/1 or -61222003200010000000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{123}.","solution":"1/x + 123x^{122}"}
+{"question":"If a coin is flipped one hundred and twenty-two times, what is the probability of getting exactly one hundred and twenty-one heads?","solution":"122/13281721259181503167822070607201492271104 or approximately 9.188e-52"}
+{"question":"Solve the equation 123x^2 - 492x + 771 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{123}.","solution":"cos(x) + 123x^{122}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{61} - y^{61})/(x - y).","solution":"-61222003200010000000000000000/1 or -61222003200010000000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{119}.","solution":"sec^2(x) + 119x^{118}"}
+{"question":"If a die is rolled one hundred and twenty-one times, what is the probability of getting at least one 2?","solution":"13281721259181503167822070607201492271103/13281721259181503167822070607201492271104 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 242x + 15376 = 0.","solution":"x=121"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{124}.","solution":"-sin(x) + 124x^{123}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{61} + y^{61})/(xy).","solution":"216841025244202449301490560348486328125/30 or approximately 7228034174806748310049685344949544.1667"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{124}.","solution":"1/x + 124x^{123}"}
+{"question":"If a coin is flipped one hundred and twenty-three times, what is the probability of getting exactly one hundred and twenty-two heads?","solution":"123/26563442518363006335644141214402984542208 or approximately 4.631e-53"}
+{"question":"Solve the equation 124x^2 - 496x + 780 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{124}.","solution":"cos(x) + 124x^{123}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{62} + y^{62})/(xy).","solution":"1835793960000300000000000000000/6 or approximately 305965660000050000000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{120}.","solution":"sec^2(x) + 120x^{119}"}
+{"question":"If a die is rolled one hundred and twenty-two times, what is the probability of getting at least one 3?","solution":"26563442518363006335644141214402984542207/26563442518363006335644141214402984542208 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 244x + 15625 = 0.","solution":"x=122"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{125}.","solution":"-sin(x) + 125x^{124}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{62} - y^{62})/(x - y).","solution":"-1835793960000300000000000000000/1 or -1835793960000300000000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{125}.","solution":"1/x + 125x^{124}"}
+{"question":"If a coin is flipped one hundred and twenty-four times, what is the probability of getting exactly one hundred and twenty-three heads?","solution":"124/53126885036726012671288282428805969084416 or approximately 2.334e-54"}
+{"question":"Solve the equation 125x^2 - 500x + 789 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{125}.","solution":"cos(x) + 125x^{124}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{62} - y^{62})/(x - y).","solution":"-1835793960000300000000000000000/1 or -1835793960000300000000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{121}.","solution":"sec^2(x) + 121x^{120}"}
+{"question":"If a die is rolled one hundred and twenty-three times, what is the probability of getting at least one 4?","solution":"53126885036726012671288282428805969084415/53126885036726012671288282428805969084416 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 246x + 15876 = 0.","solution":"x=123"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{126}.","solution":"-sin(x) + 126x^{125}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{62} + y^{62})/(xy).","solution":"1084205126221012246507452801742431640625/30 or approximately 361441025244202449301490560348486328125"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{126}.","solution":"1/x + 126x^{125}"}
+{"question":"If a coin is flipped one hundred and twenty-five times, what is the probability of getting exactly one hundred and twenty-four heads?","solution":"125/1062337770073452025342576564857611611812168832 or approximately 1.176e-55"}
+{"question":"Solve the equation 126x^2 - 504x + 798 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{126}.","solution":"cos(x) + 126x^{125}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{63} + y^{63})/(xy).","solution":"55037602800009000000000000000000/6 or approximately 9172933800001500000000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{122}.","solution":"sec^2(x) + 122x^{121}"}
+{"question":"If a die is rolled one hundred and twenty-four times, what is the probability of getting at least one 5?","solution":"106233770073452025342576564857611812168831/106233770073452025342576564857611812168832 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 248x + 16129 = 0.","solution":"x=124"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{127}.","solution":"-sin(x) + 127x^{126}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{63} - y^{63})/(x - y).","solution":"-55037602800009000000000000000000/1 or -55037602800009000000000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{127}.","solution":"1/x + 127x^{126}"}
+{"question":"If a coin is flipped one hundred and twenty-six times, what is the probability of getting exactly one hundred and twenty-five heads?","solution":"126/212467540146904050685153129715223624337664 or approximately 5.93e-57"}
+{"question":"Solve the equation 127x^2 - 508x + 807 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{127}.","solution":"cos(x) + 127x^{126}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{63} - y^{63})/(x - y).","solution":"-55037602800009000000000000000000/1 or -55037602800009000000000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{123}.","solution":"sec^2(x) + 123x^{122}"}
+{"question":"If a die is rolled one hundred and twenty-five times, what is the probability of getting at least one 6?","solution":"212467540146904050685153129715223624337663/212467540146904050685153129715223624337664 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 250x + 16384 = 0.","solution":"x=125"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{128}.","solution":"-sin(x) + 128x^{127}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{63} + y^{63})/(xy).","solution":"54120256311050562325211340869617462158203125/30 or approximately 1804008543701685410840378028987248738600.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{128}.","solution":"1/x + 128x^{127}"}
+{"question":"If a coin is flipped one hundred and twenty-seven times, what is the probability of getting exactly one hundred and twenty-six heads?","solution":"127/424935080293808101370306259430447248675328 or approximately 2.989e-58"}
+{"question":"Solve the equation 128x^2 - 512x + 816 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{128}.","solution":"cos(x) + 128x^{127}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{64} + y^{64})/(xy).","solution":"1651910500000030000000000000000000/6 or approximately 275318416666671666666666666666666.6667"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{124}.","solution":"sec^2(x) + 124x^{123}"}
+{"question":"If a die is rolled one hundred and twenty-six times, what is the probability of getting at least one 1?","solution":"424935080293808101370306259430447248675327/424935080293808101370306259430447248675328 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 252x + 16641 = 0.","solution":"x=126"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{129}.","solution":"-sin(x) + 129x^{128}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{64} - y^{64})/(x - y).","solution":"-1651910500000030000000000000000000/1 or -1651910500000030000000000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{129}.","solution":"1/x + 129x^{128}"}
+{"question":"If a coin is flipped one hundred and twenty-eight times, what is the probability of getting exactly one hundred and twenty-seven heads?","solution":"128/849870160587616202740612518860894497350656 or approximately 1.506e-59"}
+{"question":"Solve the equation 129x^2 - 516x + 825 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{129}.","solution":"cos(x) + 129x^{128}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{64} - y^{64})/(x - y).","solution":"-1651910500000030000000000000000000/1 or -1651910500000030000000000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{125}.","solution":"sec^2(x) + 125x^{124}"}
+{"question":"If a die is rolled one hundred and twenty-seven times, what is the probability of getting at least one 2?","solution":"849870160587616202740612518860894497350655/849870160587616202740612518860894497350656 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 254x + 16900 = 0.","solution":"x=127"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{130}.","solution":"-sin(x) + 130x^{129}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{64} + y^{64})/(xy).","solution":"270601281555252811626056704348087310791015625/30 or approximately 9020042718508427054201890144936243693033.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{130}.","solution":"1/x + 130x^{129}"}
+{"question":"If a coin is flipped one hundred and twenty-nine times, what is the probability of getting exactly one hundred and twenty-eight heads?","solution":"129/1699740321175232405481225037721788994701312 or approximately 7.588e-61"}
+{"question":"Solve the equation 130x^2 - 520x + 834 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{130}.","solution":"cos(x) + 130x^{129}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{65} + y^{65})/(xy).","solution":"495176015714152109959649689600000000/6 or approximately 82529335952358684993274948266666666.6667"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{126}.","solution":"sec^2(x) + 126x^{125}"}
+{"question":"If a die is rolled one hundred and twenty-eight times, what is the probability of getting at least one 3?","solution":"1699740321175232405481225037721788994701311/1699740321175232405481225037721788994701312 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 256x + 17161 = 0.","solution":"x=128"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{131}.","solution":"-sin(x) + 131x^{130}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{65} - y^{65})/(x - y).","solution":"-495176015714152109959649689600000000/1 or -495176015714152109959649689600000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{131}.","solution":"1/x + 131x^{130}"}
+{"question":"If a coin is flipped one hundred and thirty times, what is the probability of getting exactly one hundred and twenty-nine heads?","solution":"130/3399480642350464810962450075443577989402624 or approximately 3.821e-62"}
+{"question":"Solve the equation 131x^2 - 524x + 843 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{131}.","solution":"cos(x) + 131x^{130}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{65} - y^{65})/(x - y).","solution":"-495176015714152109959649689600000000/1 or -495176015714152109959649689600000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{127}.","solution":"sec^2(x) + 127x^{126}"}
+{"question":"If a die is rolled one hundred and twenty-nine times, what is the probability of getting at least one 4?","solution":"3399480642350464810962450075443577989402623/3399480642350464810962450075443577989402624 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 258x + 17424 = 0.","solution":"x=129"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{132}.","solution":"-sin(x) + 132x^{131}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{65} + y^{65})/(xy).","solution":"1353006407776264058130283521740436553955078125/30 or approximately 45100213592542135271009450724681218465169.0833"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{132}.","solution":"1/x + 132x^{131}"}
+{"question":"If a coin is flipped one hundred and thirty-one times, what is the probability of getting exactly one hundred and thirty heads?","solution":"131/6798961284700929621924900150887155978805248 or approximately 1.927e-63"}
+{"question":"Solve the equation 132x^2 - 528x + 852 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{132}.","solution":"cos(x) + 132x^{131}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{66} + y^{66})/(xy).","solution":"14901161193847656250000000000000000000/6 or approximately 2483526865641276041666666666666666.6667"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{128}.","solution":"sec^2(x) + 128x^{127}"}
+{"question":"If a die is rolled one hundred and thirty times, what is the probability of getting at least one 5?","solution":"6798961284700929621924900150887155978805247/6798961284700929621924900150887155978805248 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 260x + 17689 = 0.","solution":"x=130"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{133}.","solution":"-sin(x) + 133x^{132}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{66} - y^{66})/(x - y).","solution":"-14901161193847656250000000000000000000/1 or -14901161193847656250000000000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{133}.","solution":"1/x + 133x^{132}"}
+{"question":"If a coin is flipped one hundred and thirty-two times, what is the probability of getting exactly one hundred and thirty-one heads?","solution":"132/13597922569401859243849800301774311957610496 or approximately 9.711e-65"}
+{"question":"Solve the equation 133x^2 - 532x + 861 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{133}.","solution":"cos(x) + 133x^{132}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{66} - y^{66})/(x - y).","solution":"-14901161193847656250000000000000000000/1 or -14901161193847656250000000000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{129}.","solution":"sec^2(x) + 129x^{128}"}
+{"question":"If a die is rolled one hundred and thirty-one times, what is the probability of getting at least one 6?","solution":"13597922569401859243849800301774311957610495/13597922569401859243849800301774311957610496 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 262x + 17956 = 0.","solution":"x=131"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{134}.","solution":"-sin(x) + 134x^{133}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{66} + y^{66})/(xy).","solution":"6756532038888132290651417608702182769775390625/30 or approximately 225217734629604409688380586956739425659179.0833"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{134}.","solution":"1/x + 134x^{133}"}
+{"question":"If a coin is flipped one hundred and thirty-three times, what is the probability of getting exactly one hundred and thirty-two heads?","solution":"133/27195845138803718487699600603548623915220992 or approximately 4.892e-66"}
+{"question":"Solve the equation 134x^2 - 536x + 870 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{134}.","solution":"cos(x) + 134x^{133}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{67} + y^{67})/(xy).","solution":"450283905890997363000000000000000000000/6 or approximately 75047317648499560500000000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{129}.","solution":"sec^2(x) + 129x^{128}"}
+{"question":"If a die is rolled one hundred and thirty-two times, what is the probability of getting at least one 1?","solution":"27195845138803718487699600603548623915220991/27195845138803718487699600603548623915220992 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 264x + 18225 = 0.","solution":"x=132"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{135}.","solution":"-sin(x) + 135x^{134}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{67} - y^{67})/(x - y).","solution":"-450283905890997363000000000000000000000/1 or -450283905890997363000000000000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{135}.","solution":"1/x + 135x^{134}"}
+{"question":"If a coin is flipped one hundred and thirty-four times, what is the probability of getting exactly one hundred and thirty-three heads?","solution":"134/54391690277607436975399201207097247830441984 or approximately 2.464e-67"}
+{"question":"Solve the equation 135x^2 - 540x + 879 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{135}.","solution":"cos(x) + 135x^{134}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{67} - y^{67})/(x - y).","solution":"-450283905890997363000000000000000000000/1 or -450283905890997363000000000000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{130}.","solution":"sec^2(x) + 130x^{129}"}
+{"question":"If a die is rolled one hundred and thirty-three times, what is the probability of getting at least one 2?","solution":"54391690277607436975399201207097247830441983/54391690277607436975399201207097247830441984 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 266x + 18496 = 0.","solution":"x=133"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{136}.","solution":"-sin(x) + 136x^{135}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{67} + y^{67})/(xy).","solution":"33782660194440661453257088043510913848876953125/30 or approximately 1126088673148022048441902934783697129225.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{136}.","solution":"1/x + 136x^{135}"}
+{"question":"If a coin is flipped one hundred and thirty-five times, what is the probability of getting exactly one hundred and thirty-four heads?","solution":"135/108783380555214873950798402414194495660883968 or approximately 1.241e-68"}
+{"question":"Solve the equation 136x^2 - 544x + 888 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{136}.","solution":"cos(x) + 136x^{135}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{68} + y^{68})/(xy).","solution":"1361129467683753853853498429727072845824/6 or approximately 226854911280625642308916404954512140970.6667"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{131}.","solution":"sec^2(x) + 131x^{130}"}
+{"question":"If a die is rolled one hundred and thirty-four times, what is the probability of getting at least one 3?","solution":"108783380555214873950798402414194495660883967/108783380555214873950798402414194495660883968 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 268x + 18769 = 0.","solution":"x=134"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{137}.","solution":"-sin(x) + 137x^{136}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{68} - y^{68})/(x - y).","solution":"-1361129467683753853853498429727072845824/1 or -1361129467683753853853498429727072845824"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{137}.","solution":"1/x + 137x^{136}"}
+{"question":"If a coin is flipped one hundred and thirty-six times, what is the probability of getting exactly one hundred and thirty-five heads?","solution":"136/217566761110429747901596804828388991321767936 or approximately 6.251e-70"}
+{"question":"Solve the equation 137x^2 - 548x + 897 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{137}.","solution":"cos(x) + 137x^{136}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{68} - y^{68})/(x - y).","solution":"-1361129467683753853853498429727072845824/1 or -1361129467683753853853498429727072845824"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{132}.","solution":"sec^2(x) + 132x^{131}"}
+{"question":"If a die is rolled one hundred and thirty-five times, what is the probability of getting at least one 4?","solution":"217566761110429747901596804828388991321767935/217566761110429747901596804828388991321767936 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 270x + 19044 = 0.","solution":"x=135"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{138}.","solution":"-sin(x) + 138x^{137}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{68} + y^{68})/(xy).","solution":"168913300972203307266285440217554569244384765625/30 or approximately 5630443365740110242209514673918485641479.1667"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{138}.","solution":"1/x + 138x^{137}"}
+{"question":"If a coin is flipped one hundred and thirty-seven times, what is the probability of getting exactly one hundred and thirty-six heads?","solution":"137/435133522220859495803193609656777982643535872 or approximately 3.148e-71"}
+{"question":"Solve the equation 138x^2 - 552x + 906 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{138}.","solution":"cos(x) + 138x^{137}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{69} + y^{69})/(xy).","solution":"40874803200000000000000000000000000000/6 or approximately 6812467200000000000000000000000000.0"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{133}.","solution":"sec^2(x) + 133x^{132}"}
+{"question":"If a die is rolled one hundred and thirty-six times, what is the probability of getting at least one 5?","solution":"435133522220859495803193609656777982643535871/435133522220859495803193609656777982643535872 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 272x + 19321 = 0.","solution":"x=136"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{139}.","solution":"-sin(x) + 139x^{138}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{69} - y^{69})/(x - y).","solution":"-40874803200000000000000000000000000000/1 or -40874803200000000000000000000000000000"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{139}.","solution":"1/x + 139x^{138}"}
+{"question":"If a coin is flipped one hundred and thirty-eight times, what is the probability of getting exactly one hundred and thirty-seven heads?","solution":"138/870267044441718991606387219313555965287071744 or approximately 1.585e-72"}
+{"question":"Solve the equation 139x^2 - 556x + 915 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{139}.","solution":"cos(x) + 139x^{138}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{69} - y^{69})/(x - y).","solution":"-40874803200000000000000000000000000000/1 or -40874803200000000000000000000000000000"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{134}.","solution":"sec^2(x) + 134x^{133}"}
+{"question":"If a die is rolled one hundred and thirty-seven times, what is the probability of getting at least one 6?","solution":"870267044441718991606387219313555965287071743/870267044441718991606387219313555965287071744 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 274x + 19600 = 0.","solution":"x=137"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{140}.","solution":"-sin(x) + 140x^{139}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{69} + y^{69})/(xy).","solution":"844566504861016536331427201087772846221923828125/30 or approximately 28152216828700551211047573369592428207397.4167"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{140}.","solution":"1/x + 140x^{139}"}
+{"question":"If a coin is flipped one hundred and thirty-nine times, what is the probability of getting exactly one hundred and thirty-eight heads?","solution":"139/1740534088883437983212774438627111930574143488 or approximately 7.982e-74"}
+{"question":"Solve the equation 140x^2 - 560x + 924 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{140}.","solution":"cos(x) + 140x^{139}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{70} + y^{70})/(xy).","solution":"1180591620717411303424/6 or approximately 196765270119568550570.6667"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{135}.","solution":"sec^2(x) + 135x^{134}"}
+{"question":"If a die is rolled one hundred and thirty-eight times, what is the probability of getting at least one 1?","solution":"1740534088883437983212774438627111930574143487/1740534088883437983212774438627111930574143488 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 276x + 19881 = 0.","solution":"x=138"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{141}.","solution":"-sin(x) + 141x^{140}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{70} - y^{70})/(x - y).","solution":"-1180591620717411303424/1 or -1180591620717411303424"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{141}.","solution":"1/x + 141x^{140}"}
+{"question":"If a coin is flipped one hundred and forty times, what is the probability of getting exactly one hundred and thirty-nine heads?","solution":"140/3481068177766875966425548877254223861148286976 or approximately 4.022e-75"}
+{"question":"Solve the equation 141x^2 - 564x + 933 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{141}.","solution":"cos(x) + 141x^{140}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{70} - y^{70})/(x - y).","solution":"-1180591620717411303424/1 or -1180591620717411303424"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{136}.","solution":"sec^2(x) + 136x^{135}"}
+{"question":"If a die is rolled one hundred and thirty-nine times, what is the probability of getting at least one 2?","solution":"3481068177766875966425548877254223861148286975/3481068177766875966425548877254223861148286976 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 278x + 20164 = 0.","solution":"x=139"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{142}.","solution":"-sin(x) + 142x^{141}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{70} + y^{70})/(xy).","solution":"4222832524305082681657136005438864231109619140625/30 or approximately 140761084143502756055237866847962141036.6667"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{142}.","solution":"1/x + 142x^{141}"}
+{"question":"If a coin is flipped one hundred and forty-one times, what is the probability of getting exactly one hundred and forty heads?","solution":"141/6962136355533751932851097754508447722296573952 or approximately 2.026e-76"}
+{"question":"Solve the equation 142x^2 - 568x + 942 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{142}.","solution":"cos(x) + 142x^{141}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{71} + y^{71})/(xy).","solution":"2361183241434822606848/6 or approximately 393530540239137101141.3333"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{137}.","solution":"sec^2(x) + 137x^{136}"}
+{"question":"If a die is rolled one hundred and forty times, what is the probability of getting at least one 3?","solution":"6962136355533751932851097754508447722296573951/6962136355533751932851097754508447722296573952 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 280x + 20449 = 0.","solution":"x=140"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{143}.","solution":"-sin(x) + 143x^{142}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{71} - y^{71})/(x - y).","solution":"-2361183241434822606848/1 or -2361183241434822606848"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{143}.","solution":"1/x + 143x^{142}"}
+{"question":"If a coin is flipped one hundred and forty-two times, what is the probability of getting exactly one hundred and forty-one heads?","solution":"142/13924272711067503865702195509016895444593147904 or approximately 1.019e-77"}
+{"question":"Solve the equation 143x^2 - 572x + 951 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{143}.","solution":"cos(x) + 143x^{142}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{71} - y^{71})/(x - y).","solution":"-2361183241434822606848/1 or -2361183241434822606848"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{138}.","solution":"sec^2(x) + 138x^{137}"}
+{"question":"If a die is rolled one hundred and forty-one times, what is the probability of getting at least one 4?","solution":"13924272711067503865702195509016895444593147903/13924272711067503865702195509016895444593147904 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 282x + 20736 = 0.","solution":"x=141"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{144}.","solution":"-sin(x) + 144x^{143}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{71} + y^{71})/(xy).","solution":"21114162621525413408285680027194321155548095703125/30 or approximately 703805420717513780276189334239810705184.8333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{144}.","solution":"1/x + 144x^{143}"}
+{"question":"If a coin is flipped one hundred and forty-three times, what is the probability of getting exactly one hundred and forty-two heads?","solution":"143/27848545422135007731404391018033790889186295808 or approximately 5.135e-79"}
+{"question":"Solve the equation 144x^2 - 576x + 960 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{144}.","solution":"cos(x) + 144x^{143}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{72} + y^{72})/(xy).","solution":"4722366482869645213696/6 or approximately 787061080478274202282.6667"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{139}.","solution":"sec^2(x) + 139x^{138}"}
+{"question":"If a die is rolled one hundred and forty-two times, what is the probability of getting at least one 5?","solution":"27848545422135007731404391018033790889186295807/27848545422135007731404391018033790889186295808 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 284x + 21025 = 0.","solution":"x=142"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{145}.","solution":"-sin(x) + 145x^{144}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{72} - y^{72})/(x - y).","solution":"-4722366482869645213696/1 or -4722366482869645213696"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{145}.","solution":"1/x + 145x^{144}"}
+{"question":"If a coin is flipped one hundred and forty-four times, what is the probability of getting exactly one hundred and forty-three heads?","solution":"144/55697090844270015462808782036067581778372591616 or approximately 2.588e-80"}
+{"question":"Solve the equation 145x^2 - 580x + 969 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{145}.","solution":"cos(x) + 145x^{144}"}
+{"question":"If x = 3 and y = 4, find the value of (x^{72} - y^{72})/(x - y).","solution":"-4722366482869645213696/1 or -4722366482869645213696"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{140}.","solution":"sec^2(x) + 140x^{139}"}
+{"question":"If a die is rolled one hundred and forty-three times, what is the probability of getting at least one 6?","solution":"55697090844270015462808782036067581778372591615/55697090844270015462808782036067581778372591616 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 286x + 21316 = 0.","solution":"x=143"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{146}.","solution":"-sin(x) + 146x^{145}"}
+{"question":"If x = 5 and y = 6, find the value of (x^{72} + y^{72})/(xy).","solution":"105570813107627067041428400135971605777740478515625/30 or approximately 3519027103587570234714280004532386859258.3333"}
+{"question":"Find the derivative of f(x) = ln(x) + x^{146}.","solution":"1/x + 146x^{145}"}
+{"question":"If a coin is flipped one hundred and forty-five times, what is the probability of getting exactly one hundred and forty-four heads?","solution":"145/111394181688540030925617564072135163556745183232 or approximately 1.301e-81"}
+{"question":"Solve the equation 146x^2 - 584x + 978 = 0.","solution":"x=1 or x=3"}
+{"question":"Find the derivative of f(x) = sin(x) + x^{146}.","solution":"cos(x) + 146x^{145}"}
+{"question":"If x = 2 and y = 3, find the value of (x^{73} + y^{73})/(xy).","solution":"9444732965739290427392/6 or approximately 1574122160956548404565.3333"}
+{"question":"Find the derivative of f(x) = tan(x) + x^{141}.","solution":"sec^2(x) + 141x^{140}"}
+{"question":"If a die is rolled one hundred and forty-four times, what is the probability of getting at least one 1?","solution":"111394181688540030925617564072135163556745183231/111394181688540030925617564072135163556745183232 or approximately 0.9999999999999999"}
+{"question":"Solve the equation x^2 - 288x + 21609 = 0.","solution":"x=144"}
+{"question":"Find the derivative of f(x) = cos(x) + x^{147}.","solution":"-sin(x) + 147x^{146}"}
+{"question":"If x = 4 and y = 5, find the value of (x^{73} - y^{73})/(x - y).","solution":"-9444732965739290427392/1 or -9444732965739290427392"}
+
+
+

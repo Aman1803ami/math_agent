@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Math Agent — Smart RAG Assistant</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-0:#03040a; --bg-1:#071428; --text:#e6eefc; --muted:#94a3b8;
+      --accent1:#5eead4; --accent2:#60a5fa; --accent3:#7c3aed;
+      --danger:#fb7185; --success:#34d399;
+      --card-border:rgba(255,255,255,0.04);
+      --shadow-lg:0 18px 60px rgba(2,6,23,0.7);
+      --mono:"Space Grotesk","IBM Plex Mono",monospace;
+      --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;padding:0;background:linear-gradient(180deg,var(--bg-0),var(--bg-1));color:var(--text);font-family:var(--sans);}
+    .wrap{max-width:1200px;margin:28px auto;padding:16px;display:grid;grid-template-columns:1fr 400px;gap:22px}
+    @media(max-width:1060px){.wrap{grid-template-columns:1fr}}
+    header{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:64px;height:64px;border-radius:14px;display:grid;place-items:center;
+      background:linear-gradient(135deg,var(--accent1),var(--accent2));color:#042b34;font-weight:900;font-size:22px;box-shadow:0 8px 30px rgba(11,47,80,0.18)}
+    .title{font-size:22px;font-weight:800}
+    .subtitle{color:var(--muted);font-size:13px}
+    .card{background:rgba(255,255,255,0.01);border-radius:16px;padding:18px;border:1px solid var(--card-border);box-shadow:var(--shadow-lg)}
+    .left{display:flex;flex-direction:column;gap:12px}
+    textarea.input{width:100%;min-height:80px;padding:12px;border-radius:12px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.04);color:var(--text);font-size:15px;resize:vertical;font-family:var(--sans)}
+    textarea.input:focus{outline:2px solid var(--accent2);outline-offset:2px;box-shadow:0 0 12px var(--accent2)}
+    .controls{display:flex;gap:10px;align-items:center;margin-top:8px}
+    .btn{padding:10px 14px;border-radius:12px;font-weight:700;cursor:pointer;border:none;color:#021124;
+      background:linear-gradient(90deg,var(--accent2),var(--accent3));transition:all .15s}
+    .btn:hover,.btn:focus{transform:translateY(-2px);box-shadow:0 0 18px var(--accent2)}
+    .btn.ghost{background:transparent;color:var(--muted);border:1px solid rgba(255,255,255,0.08)}
+    .btn.ghost:hover{color:var(--text);box-shadow:0 0 12px rgba(255,255,255,0.1)}
+    .result{margin-top:12px;border:1px solid rgba(255,255,255,0.05);border-radius:12px;overflow:hidden}
+    .meta{display:flex;justify-content:space-between;align-items:center;padding:12px;background:rgba(255,255,255,0.02)}
+    .method{padding:6px 12px;border-radius:999px;font-weight:700;font-size:13px}
+    .method.kb{background:linear-gradient(90deg,#c7f9ff,#94f2ff);color:#031f2b}
+    .method.sympy{background:linear-gradient(90deg,#c7d2fe,#a5b4fc);color:#091234}
+    .method.search{background:linear-gradient(90deg,#fde68a,#fca5a5);color:#3a0d0d}
+    .method.fallback{background:linear-gradient(90deg,#e5e7eb,#d1d5db);color:#222}
+    pre.answer{margin:0;padding:14px;border-radius:10px;background:rgba(255,255,255,0.02);font-family:var(--mono);white-space:pre-wrap}
+    .steps{margin-top:12px;display:flex;flex-direction:column;gap:8px}
+    .step{padding:10px;border-radius:8px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.04);color:var(--muted)}
+    .fbRow{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
+    .fbBtn{padding:8px 12px;border-radius:10px;font-weight:700;cursor:pointer;border:none;transition:all .2s}
+    .fbBtn.yes{background:linear-gradient(90deg,#86efac,#34d399);color:#032b21}
+    .fbBtn.no{background:linear-gradient(90deg,#fecaca,#f87171);color:#3a0c0c}
+    .fbBtn:hover{transform:translateY(-3px);box-shadow:0 0 14px rgba(255,255,255,0.2)}
+    .examples{display:grid;gap:8px}
+    .example{padding:10px;border-radius:10px;background:rgba(255,255,255,0.02);cursor:pointer;border:1px solid rgba(255,255,255,0.02)}
+    .example:hover{transform:translateY(-3px);box-shadow:0 0 14px var(--accent2)}
+    .feedbackList{max-height:220px;overflow:auto;display:flex;flex-direction:column;gap:8px;padding:6px}
+    .small{color:var(--muted);font-size:13px}
+    .loader{width:18px;height:18px;border-radius:50%;border:3px solid rgba(255,255,255,0.06);border-top-color:var(--accent2);animation:spin 1s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    footer{text-align:center;margin-top:18px;color:var(--muted);font-size:13px}
+    .toast{position:fixed;bottom:20px;right:20px;padding:10px 14px;border-radius:10px;font-weight:600;opacity:0;transition:opacity .3s,transform .3s}
+    .toast.show{opacity:1;transform:translateY(-10px)}
+    .toast.success{background:var(--success);color:#032b21}
+    .toast.error{background:var(--danger);color:#3a0c0c}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">∑</div>
+        <div>
+          <div class="title">Math Agent</div>
+          <div class="subtitle">KB → SymPy → Web • Self-learning with feedback</div>
+        </div>
+      </div>
+      <div class="small">Local demo • port 8000</div>
+    </header>
+
+    <!-- Left -->
+    <main class="card left">
+      <textarea id="question" class="input" placeholder="Type your math question here..."></textarea>
+      <div class="controls">
+        <button id="solveBtn" class="btn">Solve</button>
+        <button id="againBtn" class="btn ghost">Again</button>
+        <button id="clearBtn" class="btn ghost">Clear</button>
+        <div style="flex:1"></div>
+        <button id="printBtn" class="btn ghost">Print</button>
+      </div>
+
+      <div id="result" class="result" style="display:none">
+        <div class="meta">
+          <div style="display:flex;gap:8px;align-items:center">
+            <div id="methodBadge" class="method">—</div>
+            <div id="methodText" class="small">Method: —</div>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center">
+            <div id="spinner" class="loader" style="display:none"></div>
+            <button id="copyBtn" class="btn ghost">Copy</button>
+          </div>
+        </div>
+        <pre id="answer" class="answer">Answer will appear here.</pre>
+        <div id="steps" class="steps" style="display:none"></div>
+        <div class="fbRow">
+          <button id="fbYes" class="fbBtn yes">Yes — correct</button>
+          <button id="fbNo" class="fbBtn no">No — incorrect</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- Right -->
+    <aside class="right">
+      <div class="card">
+        <div class="small">We first search KB. If no confident hit, we try SymPy. If that fails, we search the web (math-filtered). Positive feedback grows KB.</div>
+      </div>
+      <div class="card">
+        <div class="small" style="margin-bottom:6px">Examples (click to use)</div>
+        <div id="examples" class="examples"></div>
+      </div>
+      <div class="card">
+        <div class="small" style="margin-bottom:6px">Recently Learned</div>
+        <div id="recentList" class="feedbackList"><div class="small">No recent items yet.</div></div>
+        <div style="display:flex;gap:8px;margin-top:8px">
+          <button id="refreshRecent" class="btn ghost">Refresh</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="small" style="margin-bottom:6px">Recent Feedback</div>
+        <div id="feedbackList" class="feedbackList"><div class="small">No feedback loaded yet.</div></div>
+        <div style="display:flex;gap:8px;margin-top:8px">
+          <button id="refreshFb" class="btn ghost">Refresh</button>
+        </div>
+      </div>
+    </aside>
+
+    <footer style="grid-column:1/-1">Built with ❤ — Retrieval-Augmented Math Agent</footer>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+<script>
+    const SOLVE_URL="/solve",FEEDBACK_URL="/feedback",FEEDBACK_ALL_URL="/feedback/all",KB_EXAMPLES_URL="/kb/examples",RECENT_URL="/kb/recent";
+  const EXAMPLE_POOL=[
+    "Solve x^2 - 5x + 6 = 0","Differentiate f(x)=3x^2+4x-5","Integrate ∫2x dx",
+    "Simplify (2x^2 y)(3xy^2)","Derivative of sin(x)*cos(x)","Solve 2x+7=19",
+    "Circle area=25π, find radius","Simplify (x^3*y^2)/(x*y)","Limit as x→0 (sin x)/x",
+    "Eigenvalues of [[2,0],[0,3]]","Integral of e^x","Slope of line (1,2),(3,8)","Solve 3x^2-12=0"
+  ];
+  let visibleExamples=[],lastQ="",lastA="",lastM="";
+  const qEl=document.getElementById("question"),solveBtn=document.getElementById("solveBtn"),againBtn=document.getElementById("againBtn"),clearBtn=document.getElementById("clearBtn"),printBtn=document.getElementById("printBtn"),resBlock=document.getElementById("result"),mBadge=document.getElementById("methodBadge"),mText=document.getElementById("methodText"),spinner=document.getElementById("spinner"),ansPre=document.getElementById("answer"),stepsDiv=document.getElementById("steps"),fbYes=document.getElementById("fbYes"),fbNo=document.getElementById("fbNo"),copyBtn=document.getElementById("copyBtn"),examplesDiv=document.getElementById("examples"),fbList=document.getElementById("feedbackList"),refreshFb=document.getElementById("refreshFb"),recentList=document.getElementById("recentList"),refreshRecent=document.getElementById("refreshRecent"),toast=document.getElementById("toast");
+
+  function setMethod(m){mText.textContent="Method: "+m.toUpperCase();mBadge.textContent=m.toUpperCase();mBadge.className="method "+m}
+  function showSpinner(s){spinner.style.display=s?"inline-block":"none"}
+  function showRes(s){resBlock.style.display=s?"block":"none"}
+  function showAns(t){ansPre.textContent=t}
+  function showSteps(arr){if(!arr||!arr.length){stepsDiv.style.display="none";stepsDiv.innerHTML="";return;}stepsDiv.style.display="block";stepsDiv.innerHTML="";arr.forEach((s,i)=>{const d=document.createElement("div");d.className="step";d.innerHTML=`<strong>Step ${i+1}:</strong> ${s}`;stepsDiv.appendChild(d)})}
+  function toastMsg(msg,type="success"){toast.textContent=msg;toast.className="toast "+type+" show";setTimeout(()=>{toast.className="toast"},2000)}
+
+  async function ask(q){
+    lastQ=q;showRes(true);showSpinner(true);setMethod("…");showAns("Solving…");showSteps([]);
+    try{
+      const r=await fetch(SOLVE_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:q})});
+      if(!r.ok){showAns("⚠ Server error");setMethod("fallback");return;}
+      const p=await r.json();
+      const a=p.final_answer||p.answer||"";const u=(p.used||"fallback").toLowerCase();const st=p.steps||[];
+      lastA=a;lastM=u;setMethod(u);showAns(a||"❌ No answer");showSteps(st)
+    }catch(e){showAns("⚠ Network error");setMethod("fallback")}
+    finally{showSpinner(false)}
+  }
+
+  async function sendFb(ok){
+    if(!lastQ)return;
+    const pl={question:lastQ,system_answer:lastA,is_correct:!!ok,corrected_solution:ok?null:""};
+    try{
+      await fetch(FEEDBACK_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(pl)});
+      toastMsg("Feedback recorded","success");
+      loadFb();loadRecent();
+    }catch(e){toastMsg("Feedback failed","error")}
+  }
+
+  async function loadFb(){
+    try{
+      const r=await fetch(FEEDBACK_ALL_URL);
+      if(!r.ok){fbList.innerHTML="<div class='small'>Error loading feedback</div>";return;}
+      const j=await r.json();const rows=j.feedback||[];
+      if(!rows.length){fbList.innerHTML="<div class='small'>No feedback yet.</div>";return;}
+      fbList.innerHTML="";
+      rows.slice(0,20).forEach(r=>{
+        const d=document.createElement("div");d.className="small";
+        d.textContent=(r.question||r[1])+ " → "+(r.is_correct?"Correct":"Incorrect");
+        fbList.appendChild(d)
+      })
+    }catch(e){fbList.innerHTML="<div class='small'>Failed to load feedback</div>"}
+  }
+
+  async function loadRecent(){
+    try{
+      const r=await fetch(RECENT_URL);
+      if(!r.ok){recentList.innerHTML="<div class='small'>Error loading recent</div>";return;}
+      const j=await r.json();const rows=j.recent||[];
+      if(!rows.length){recentList.innerHTML="<div class='small'>No recent items yet.</div>";return;}
+      recentList.innerHTML="";
+      rows.forEach(r=>{
+        const d=document.createElement("div");d.className="small";
+        d.textContent=`${r.text} (src: ${r.source})`;
+        recentList.appendChild(d)
+      })
+    }catch(e){recentList.innerHTML="<div class='small'>Failed to load recent</div>"}
+  }
+
+  async function loadExamples(){
+    try{
+      const r=await fetch(KB_EXAMPLES_URL);
+      if(r.ok){
+        const arr=await r.json();
+        if(Array.isArray(arr)&&arr.length){visibleExamples=arr.slice(0,6)}
+      }
+    }catch(e){}
+    if(!visibleExamples.length){visibleExamples=[...EXAMPLE_POOL];shuffle(visibleExamples)}
+    renderExamples()
+  }
+
+  function renderExamples(){
+    examplesDiv.innerHTML="";
+    visibleExamples.slice(0,6).forEach((t,i)=>{
+      const el=document.createElement("div");el.className="example";el.textContent=t;
+      el.onclick=()=>{qEl.value=t;replaceEx(i)};
+      el.onmouseover=()=>{el.style.boxShadow="0 0 18px var(--accent2)"}; // glow on hover
+      el.onmouseout=()=>{el.style.boxShadow=""};
+      examplesDiv.appendChild(el)
+    })
+  }
+
+  function replaceEx(i){
+    const pool=EXAMPLE_POOL.filter(x=>!visibleExamples.includes(x));
+    visibleExamples[i]=pool.length?pool[Math.floor(Math.random()*pool.length)]:EXAMPLE_POOL[Math.floor(Math.random()*EXAMPLE_POOL.length)];
+    renderExamples()
+  }
+
+  function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}}
+
+  // Events
+  solveBtn.onclick=()=>{if(qEl.value.trim())ask(qEl.value.trim())}
+  againBtn.onclick=()=>{if(lastQ)ask(lastQ)}
+  clearBtn.onclick=()=>{qEl.value="";showRes(false)}
+  printBtn.onclick=()=>{window.print()}
+  copyBtn.onclick=()=>{navigator.clipboard.writeText(ansPre.textContent);toastMsg("Copied!")}
+  fbYes.onclick=()=>sendFb(true)
+  fbNo.onclick=()=>sendFb(false)
+  refreshFb.onclick=loadFb
+  refreshRecent.onclick=loadRecent
+
+  // Init
+  ;(function init(){loadExamples();loadFb();loadRecent()})()
+</script>
+</body>
+</html>

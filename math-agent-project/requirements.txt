@@ -1,0 +1,22 @@
+fastapi
+uvicorn[standard]
+pydantic
+jinja2
+
+# RAG stack
+chromadb
+langchain
+langchain-community
+langchain-huggingface
+sentence-transformers
+
+# Agent orchestration
+langgraph
+
+# Free search + math
+duckduckgo-search
+httpx
+sympy
+
+# Utils
+numpy
